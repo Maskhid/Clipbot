@@ -1,0 +1,57 @@
+{
+  "asset": "1cc1efbf0c44-00-f414.mp4",
+  "brands": [
+    "peakgaminggt"
+  ],
+  "campaign": {
+    "brief": "Priority: funny moments, crazy gaming moments and big reactions; also strong opinions, memorable quotes and the best IRL interactions. One clear moment per clip; cut anything that needs more than a few seconds of context. Never portray Bobby in a negative light. Captions and titles must match what actually happens.",
+    "captions": true,
+    "content_type": "a moment from streamer Bobby Vanriper's Twitch stream",
+    "cta": "Follow Bobby Vanriper on Twitch: twitch.tv/bobby_vanriper",
+    "end_card": {
+      "seconds": 3,
+      "text": "Follow Bobby Vanriper on Twitch\ntwitch.tv/bobby_vanriper"
+    },
+    "hashtag_pool": [
+      "#twitch",
+      "#streamer",
+      "#twitchclips",
+      "#gaming",
+      "#funnymoments"
+    ],
+    "hashtags": [
+      "#bobbyvanriper"
+    ],
+    "max_hashtags": 4,
+    "name": "Bobby Van Riper",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "pool_pick": 3
+  },
+  "captions": {
+    "hype": "Bobby playing through GTA and totally losing it over what he finds in the game 😂"
+  },
+  "created_at": "2026-11-29T08:20:02Z",
+  "credit": "@bobby_vanriper on Twitch",
+  "duration": 18.3,
+  "end": 1935.3,
+  "hashtags": [
+    "#bobbyvanriper",
+    "#gta6",
+    "#twitchstreamer",
+    "#gamingmoments"
+  ],
+  "hook": "Bobby discovers NPCs in GTA 🤯",
+  "id": "1cc1efbf0c44-00-f414",
+  "score": 4.422,
+  "shared": false,
+  "source": "https://www.twitch.tv/videos/2943840595",
+  "source_key": "1cc1efbf0c44",
+  "start": 1917.0,
+  "tag": "clips-2026-11-29",
+  "title": "Bobby Reacts to GTA NPCs",
+  "watermarked": true
+}
