@@ -1,12 +1,5 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "A wildfire traps you inside a canyon, forcing you to run downhill through blinding smoke. After bypassing a blocked trail through a drainage pipe, you reach a wooden gorge bridge that is already catching fire."
-    ],
-    "title": "Wildfire Inferno"
-  },
+  "arc": {},
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -26,9 +19,11 @@
     "Solar Storm Crisis",
     "Solar Storm Crisis",
     "Solar Storm Crisis",
+    "Wildfire Inferno",
+    "Wildfire Inferno",
     "Wildfire Inferno"
   ],
   "made": {
-    "2026-11-28": 2
+    "2026-11-29": 2
   }
 }
