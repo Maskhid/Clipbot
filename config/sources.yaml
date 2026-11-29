@@ -1166,6 +1166,17 @@ sources:
     credit: "@bobby_vanriper on Twitch"
     layout: "auto"
     max_clips: 6
+  - url: "https://www.twitch.tv/videos/2943625683"
+    start: "00:20:00"
+    end: "01:18:07"
+    added_by: watch  # 77365  LETS GET VERIFIED  GTA GAMEPLAY GETTING TO 90  FORTNI
+    campaign: {"name": "Bobby Van Riper", "captions": true, "platforms": ["instagram", "tiktok", "youtube"], "hashtags": ["#bobbyvanriper"], "hashtag_pool": ["#twitch", "#streamer", "#twitchclips", "#gaming", "#funnymoments"], "pool_pick": 3, "max_hashtags": 4, "cta": "Follow Bobby Vanriper on Twitch: twitch.tv/bobby_vanriper", "end_card": {"text": "Follow Bobby Vanriper on Twitch\ntwitch.tv/bobby_vanriper", "seconds": 3}, "content_type": "a moment from streamer Bobby Vanriper's Twitch stream", "brief": "Priority: funny moments, crazy gaming moments and big reactions; also strong opinions, memorable quotes and the best IRL interactions. One clear moment per clip; cut anything that needs more than a few seconds of context. Never portray Bobby in a negative light. Captions and titles must match what actually happens."}
+    only_gaming: false
+    brands: ["peakgaminggt"]
+    distribute: "split"
+    credit: "@bobby_vanriper on Twitch"
+    layout: "auto"
+    max_clips: 6
 
 channels:
   - url: "https://www.twitch.tv/kaicenat"
