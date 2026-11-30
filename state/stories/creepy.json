@@ -21,9 +21,11 @@
     "The Corner Mirror",
     "The Knotted Cord",
     "The Mirror Delay",
-    "The Obstacle Alert"
+    "The Obstacle Alert",
+    "The Autofocus Box",
+    "The Elevator Floor"
   ],
   "made": {
-    "2026-11-29": 2
+    "2026-11-30": 2
   }
 }

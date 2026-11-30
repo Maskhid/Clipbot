@@ -1,5 +1,13 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "The viewer gets trapped on a collapsing suspension bridge during a sudden structural failure. After escaping their sliding car, they reach for a maintenance ladder just as the concrete crumbles away, leaving them hanging over a massive drop.",
+      "The viewer escapes the crumbling ladder by grabbing a swinging cable, but gets stuck by their backpack just as the cable snaps, ending with a dramatic fall toward a safety net."
+    ],
+    "title": "Bridge Collapse"
+  },
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -21,9 +29,11 @@
     "Solar Storm Crisis",
     "Wildfire Inferno",
     "Wildfire Inferno",
-    "Wildfire Inferno"
+    "Wildfire Inferno",
+    "Bridge Collapse",
+    "Bridge Collapse"
   ],
   "made": {
-    "2026-11-29": 2
+    "2026-11-30": 2
   }
 }

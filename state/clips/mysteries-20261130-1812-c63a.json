@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261130-1812-c63a.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Six miles deep in the Atacama Trench, life shouldn't exist... but it does."
+  },
+  "created_at": "2026-11-30T18:13:28Z",
+  "credit": null,
+  "duration": 37.73,
+  "end": 37.733333,
+  "hashtags": [
+    "#ocean",
+    "#science",
+    "#deepsea",
+    "#mystery"
+  ],
+  "hook": null,
+  "id": "mysteries-20261130-1812-c63a",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Atacama Trench?",
+    "summary": "This episode explores the extreme depths of the Atacama Trench, revealing how fragile-looking snailfish survive crushing pressure using unique cellular adaptations."
+  },
+  "tag": "clips-2026-11-30",
+  "title": "What Lies at the Bottom of the Atacama Trench?",
+  "watermarked": true
+}

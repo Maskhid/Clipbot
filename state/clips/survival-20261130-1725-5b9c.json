@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261130-1725-5b9c.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The bridge is collapsing beneath your tires. What is your next move?"
+  },
+  "created_at": "2026-11-30T17:26:47Z",
+  "credit": null,
+  "duration": 53.4,
+  "end": 53.4,
+  "hashtags": [
+    "#survival",
+    "#storytime",
+    "#interactive",
+    "#scenarios"
+  ],
+  "hook": null,
+  "id": "survival-20261130-1725-5b9c",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 1,
+    "series": "Bridge Collapse",
+    "summary": "The viewer gets trapped on a collapsing suspension bridge during a sudden structural failure. After escaping their sliding car, they reach for a maintenance ladder just as the concrete crumbles away, leaving them hanging over a massive drop."
+  },
+  "tag": "clips-2026-11-30",
+  "title": "Bridge Collapse - Part 1",
+  "watermarked": true
+}
