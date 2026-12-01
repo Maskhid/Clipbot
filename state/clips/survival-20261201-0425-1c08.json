@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261201-0425-1c08.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "You are 500 feet in the air when the cable snaps! Could you survive this sky tram disaster?"
+  },
+  "created_at": "2026-12-01T04:26:51Z",
+  "credit": null,
+  "duration": 65.37,
+  "end": 65.366667,
+  "hashtags": [
+    "#SurviveThis",
+    "#CableCarTrap",
+    "#InteractiveStory",
+    "#SurvivalChallenge"
+  ],
+  "hook": null,
+  "id": "survival-20261201-0425-1c08",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 1,
+    "series": "Sky Tram Trap",
+    "summary": "You are stuck in a high-altitude cable car when the main cable snaps. After jettisoning weight to stay balanced, lightning hits the cable tower, sending the car into freefall into the mist."
+  },
+  "tag": "clips-2026-12-01",
+  "title": "Sky Tram Trap - Part 1",
+  "watermarked": true
+}

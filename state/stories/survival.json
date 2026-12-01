@@ -1,12 +1,11 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "The viewer gets trapped on a collapsing suspension bridge during a sudden structural failure. After escaping their sliding car, they reach for a maintenance ladder just as the concrete crumbles away, leaving them hanging over a massive drop.",
-      "The viewer escapes the crumbling ladder by grabbing a swinging cable, but gets stuck by their backpack just as the cable snaps, ending with a dramatic fall toward a safety net."
+      "You are stuck in a high-altitude cable car when the main cable snaps. After jettisoning weight to stay balanced, lightning hits the cable tower, sending the car into freefall into the mist."
     ],
-    "title": "Bridge Collapse"
+    "title": "Sky Tram Trap"
   },
   "history": [
     "Subway Flood",
@@ -31,9 +30,11 @@
     "Wildfire Inferno",
     "Wildfire Inferno",
     "Bridge Collapse",
-    "Bridge Collapse"
+    "Bridge Collapse",
+    "Bridge Collapse",
+    "Sky Tram Trap"
   ],
   "made": {
-    "2026-11-30": 2
+    "2026-12-01": 2
   }
 }
