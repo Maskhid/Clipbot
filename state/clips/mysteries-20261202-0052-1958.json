@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261202-0052-1958.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "An area of space so vast and empty, it defies what we know about the universe."
+  },
+  "created_at": "2026-12-02T00:54:24Z",
+  "credit": null,
+  "duration": 68.87,
+  "end": 68.866667,
+  "hashtags": [
+    "#space",
+    "#bootesvoid",
+    "#astronomy",
+    "#deepunknown"
+  ],
+  "hook": null,
+  "id": "mysteries-20261202-0052-1958",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies Inside the Boötes Void?",
+    "summary": "This episode explores the Boötes Void, a giant 300-million-light-year hole in space containing only about 60 galaxies. It explains how scientists believe smaller voids merged to create this massive cosmic mystery."
+  },
+  "tag": "clips-2026-12-02",
+  "title": "What Lies Inside the Boötes Void?",
+  "watermarked": true
+}

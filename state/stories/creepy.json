@@ -25,9 +25,11 @@
     "The Autofocus Box",
     "The Elevator Floor",
     "The Wrong Pulse",
-    "The Wrong Call"
+    "The Wrong Call",
+    "The Occupancy Sensor",
+    "The 10 PM Blinds"
   ],
   "made": {
-    "2026-12-01": 2
+    "2026-12-02": 2
   }
 }

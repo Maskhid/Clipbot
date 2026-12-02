@@ -1,12 +1,5 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "You are stuck in a high-altitude cable car when the main cable snaps. After jettisoning weight to stay balanced, lightning hits the cable tower, sending the car into freefall into the mist."
-    ],
-    "title": "Sky Tram Trap"
-  },
+  "arc": {},
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -32,9 +25,11 @@
     "Bridge Collapse",
     "Bridge Collapse",
     "Bridge Collapse",
+    "Sky Tram Trap",
+    "Sky Tram Trap",
     "Sky Tram Trap"
   ],
   "made": {
-    "2026-12-01": 2
+    "2026-12-02": 2
   }
 }

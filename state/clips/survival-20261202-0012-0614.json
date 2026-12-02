@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261202-0012-0614.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The emergency brake saved your life for thirty seconds. Now the tram is on fire and falling apart."
+  },
+  "created_at": "2026-12-02T00:13:38Z",
+  "credit": null,
+  "duration": 58.57,
+  "end": 58.568,
+  "hashtags": [
+    "#survivethis",
+    "#survivalchallenge",
+    "#chooseyourstory",
+    "#animatedshorts"
+  ],
+  "hook": null,
+  "id": "survival-20261202-0012-0614",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Sky Tram Trap",
+    "summary": "The emergency brake abruptly stops the cable car's fall, but lightning ignites the console, filling the cabin with smoke. You escape through the roof hatch just as the remaining clamp snaps, leaving you no choice but to jump toward a distant maintenance ledge."
+  },
+  "tag": "clips-2026-12-02",
+  "title": "Sky Tram Trap - Part 2",
+  "watermarked": true
+}

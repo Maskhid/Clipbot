@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261202-0028-2819.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "You jump into empty air thousands of feet above the ground. Can you survive the final descent?"
+  },
+  "created_at": "2026-12-02T00:29:59Z",
+  "credit": null,
+  "duration": 60.33,
+  "end": 60.333333,
+  "hashtags": [
+    "#survivalskills",
+    "#skycar",
+    "#emergency",
+    "#surviveshow"
+  ],
+  "hook": null,
+  "id": "survival-20261202-0028-2819",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 3,
+    "series": "Sky Tram Trap",
+    "summary": "You successfully jump from the falling sky tram onto a tower maintenance ledge. After climbing down the freezing steel structure, you reach the mountain ridge and are rescued by a search team."
+  },
+  "tag": "clips-2026-12-02",
+  "title": "Sky Tram Trap - Part 3",
+  "watermarked": true
+}
