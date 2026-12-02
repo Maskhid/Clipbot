@@ -1,0 +1,57 @@
+{
+  "asset": "53a334c14f27-00-31b1.mp4",
+  "brands": [
+    "peakgaminggt"
+  ],
+  "campaign": {
+    "brief": "Priority: funny moments, crazy gaming moments and big reactions; also strong opinions, memorable quotes and the best IRL interactions. One clear moment per clip; cut anything that needs more than a few seconds of context. Never portray Bobby in a negative light. Captions and titles must match what actually happens.",
+    "captions": true,
+    "content_type": "a moment from streamer Bobby Vanriper's Twitch stream",
+    "cta": "Follow Bobby Vanriper on Twitch: twitch.tv/bobby_vanriper",
+    "end_card": {
+      "seconds": 3,
+      "text": "Follow Bobby Vanriper on Twitch\ntwitch.tv/bobby_vanriper"
+    },
+    "hashtag_pool": [
+      "#twitch",
+      "#streamer",
+      "#twitchclips",
+      "#gaming",
+      "#funnymoments"
+    ],
+    "hashtags": [
+      "#bobbyvanriper"
+    ],
+    "max_hashtags": 4,
+    "name": "Bobby Van Riper",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "pool_pick": 3
+  },
+  "captions": {
+    "hype": "Bobby hypes up the final heist on his stream! 🎯"
+  },
+  "created_at": "2026-12-02T22:22:16Z",
+  "credit": "@bobby_vanriper on Twitch",
+  "duration": 17.8,
+  "end": 11677.4,
+  "hashtags": [
+    "#gta6",
+    "#bobbyvanriper",
+    "#twitch",
+    "#gaming"
+  ],
+  "hook": "Final heist is going down 🔥",
+  "id": "53a334c14f27-00-31b1",
+  "score": 6.45,
+  "shared": false,
+  "source": "https://www.twitch.tv/videos/2946413786",
+  "source_key": "53a334c14f27",
+  "start": 11659.6,
+  "tag": "clips-2026-12-02",
+  "title": "Bobby prepares for the final heist on stream",
+  "watermarked": true
+}
