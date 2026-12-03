@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261203-0546-f333.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "That close call was way too tight! Can you escape the collapsing building in Part 3?"
+  },
+  "created_at": "2026-12-03T05:48:00Z",
+  "credit": null,
+  "duration": 37.97,
+  "end": 37.966667,
+  "hashtags": [
+    "#survival",
+    "#sinkhole",
+    "#interactive",
+    "#storytime"
+  ],
+  "hook": null,
+  "id": "survival-20261203-0546-f333",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Giant Sinkhole",
+    "summary": "The viewer dodges a live electric wire, survives a falling concrete slab by diving under stairs, and now faces a completely destroyed fire escape as Part 3 approaches."
+  },
+  "tag": "clips-2026-12-03",
+  "title": "Giant Sinkhole - Part 2",
+  "watermarked": true
+}

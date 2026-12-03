@@ -1,5 +1,13 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "A massive urban sinkhole opens up downtown, swallowing cars and pavement. The boy barely escapes falling into the chasm by leaping onto a building's fire escape, only for the building to begin crumbling as a snapped live power cable whips straight toward him.",
+      "The viewer dodges a live electric wire, survives a falling concrete slab by diving under stairs, and now faces a completely destroyed fire escape as Part 3 approaches."
+    ],
+    "title": "Giant Sinkhole"
+  },
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -27,9 +35,11 @@
     "Bridge Collapse",
     "Sky Tram Trap",
     "Sky Tram Trap",
-    "Sky Tram Trap"
+    "Sky Tram Trap",
+    "Giant Sinkhole",
+    "Giant Sinkhole"
   ],
   "made": {
-    "2026-12-02": 2
+    "2026-12-03": 2
   }
 }

@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261203-0652-96f8.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Never trust an e-reader that writes its own story."
+  },
+  "created_at": "2026-12-03T06:54:18Z",
+  "credit": null,
+  "duration": 46.9,
+  "end": 46.9,
+  "hashtags": [
+    "#creepy",
+    "#horrorstories",
+    "#scary",
+    "#storytime"
+  ],
+  "hook": null,
+  "id": "creepy-20261203-0652-96f8",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Unsaved Bookmark",
+    "summary": "A reader finds an e-reader displaying a live story about her exact actions. When the text reveals a presence under her bed, she realizes she is the character in a horrifying loop."
+  },
+  "tag": "clips-2026-12-03",
+  "title": "The Unsaved Bookmark",
+  "watermarked": true
+}
