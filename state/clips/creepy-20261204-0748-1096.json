@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261204-0748-1096.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "He lives twelve floors up. There are no balconies outside..."
+  },
+  "created_at": "2026-12-04T07:50:07Z",
+  "credit": null,
+  "duration": 76.73,
+  "end": 76.733333,
+  "hashtags": [
+    "#scarystories",
+    "#creepypasta",
+    "#shortscarystories",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261204-0748-1096",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Twelfth Floor Window",
+    "summary": "A man living on the 12th floor starts seeing breath marks and handprints on the outside of his bedroom window. One night, an invisible entity outside writes 'LET ME IN' on the fogged glass and knocks."
+  },
+  "tag": "clips-2026-12-04",
+  "title": "The Twelfth Floor Window",
+  "watermarked": true
+}

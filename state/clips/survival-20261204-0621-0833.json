@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261204-0621-0833.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The floor is sliding straight into a bottomless pit. Here is how you make it out alive."
+  },
+  "created_at": "2026-12-04T06:23:04Z",
+  "credit": null,
+  "duration": 52.4,
+  "end": 52.4,
+  "hashtags": [
+    "#survivethis",
+    "#sinkhole",
+    "#survival",
+    "#whatwouldyoudo"
+  ],
+  "hook": null,
+  "id": "survival-20261204-0621-0833",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 3,
+    "series": "Giant Sinkhole",
+    "summary": "Dangling over the sinkhole, the boy kicks through an office window into the tilting building. He crawls uphill through a collapsing, flooded corridor and bursts through a rear fire exit just as the building shears into the abyss, finally reaching safety."
+  },
+  "tag": "clips-2026-12-04",
+  "title": "Giant Sinkhole - Part 3",
+  "watermarked": true
+}

@@ -29,9 +29,11 @@
     "The Occupancy Sensor",
     "The 10 PM Blinds",
     "The Blank Contact",
-    "The Unsaved Bookmark"
+    "The Unsaved Bookmark",
+    "The Smart Lock Alert",
+    "The Twelfth Floor Window"
   ],
   "made": {
-    "2026-12-03": 2
+    "2026-12-04": 2
   }
 }

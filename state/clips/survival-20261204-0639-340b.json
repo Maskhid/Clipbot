@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261204-0639-340b.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "A nuclear reactor breached and you have 10 minutes to survive. Would you make it underground in time?"
+  },
+  "created_at": "2026-12-04T06:41:03Z",
+  "credit": null,
+  "duration": 62.63,
+  "end": 62.633333,
+  "hashtags": [
+    "#survivalskill",
+    "#disaster",
+    "#storytime",
+    "#whatwouldyoudo"
+  ],
+  "hook": null,
+  "id": "survival-20261204-0639-340b",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 1,
+    "series": "Nuclear Meltdown",
+    "summary": "A nuclear reactor meltdown strikes the city. You head underground to avoid the radiation, but get trapped in a flooded tunnel behind a locked blast door."
+  },
+  "tag": "clips-2026-12-04",
+  "title": "Nuclear Meltdown - Part 1",
+  "watermarked": true
+}

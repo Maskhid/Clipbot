@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261204-0710-8d8c.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "There are hidden lakes boiling at the bottom of the Red Sea. Here is what scientists found inside them."
+  },
+  "created_at": "2026-12-04T07:12:48Z",
+  "credit": null,
+  "duration": 76.4,
+  "end": 76.4,
+  "hashtags": [
+    "#oceanmysteries",
+    "#redsea",
+    "#deepsea",
+    "#spaceandscience"
+  ],
+  "hook": null,
+  "id": "mysteries-20261204-0710-8d8c",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Red Sea?",
+    "summary": "This episode explores the toxic, super-heated brine pools at the bottom of the Red Sea, including the Atlantis II Deep, explaining how extremophile life survives in these zero-oxygen underwater lakes rich in heavy metals."
+  },
+  "tag": "clips-2026-12-04",
+  "title": "What Lies at the Bottom of the Red Sea?",
+  "watermarked": true
+}

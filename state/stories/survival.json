@@ -1,12 +1,11 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "A massive urban sinkhole opens up downtown, swallowing cars and pavement. The boy barely escapes falling into the chasm by leaping onto a building's fire escape, only for the building to begin crumbling as a snapped live power cable whips straight toward him.",
-      "The viewer dodges a live electric wire, survives a falling concrete slab by diving under stairs, and now faces a completely destroyed fire escape as Part 3 approaches."
+      "A nuclear reactor meltdown strikes the city. You head underground to avoid the radiation, but get trapped in a flooded tunnel behind a locked blast door."
     ],
-    "title": "Giant Sinkhole"
+    "title": "Nuclear Meltdown"
   },
   "history": [
     "Subway Flood",
@@ -37,9 +36,11 @@
     "Sky Tram Trap",
     "Sky Tram Trap",
     "Giant Sinkhole",
-    "Giant Sinkhole"
+    "Giant Sinkhole",
+    "Giant Sinkhole",
+    "Nuclear Meltdown"
   ],
   "made": {
-    "2026-12-03": 2
+    "2026-12-04": 2
   }
 }
