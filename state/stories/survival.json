@@ -1,12 +1,5 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "A nuclear reactor meltdown strikes the city. You head underground to avoid the radiation, but get trapped in a flooded tunnel behind a locked blast door."
-    ],
-    "title": "Nuclear Meltdown"
-  },
+  "arc": {},
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -38,9 +31,11 @@
     "Giant Sinkhole",
     "Giant Sinkhole",
     "Giant Sinkhole",
+    "Nuclear Meltdown",
+    "Nuclear Meltdown",
     "Nuclear Meltdown"
   ],
   "made": {
-    "2026-12-04": 2
+    "2026-12-05": 2
   }
 }
