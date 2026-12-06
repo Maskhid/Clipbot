@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261206-1600-7e9f.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Deep beneath the Atlantic ocean lies a crack that shapes our entire planet. Would you explore the Romanche Trench?"
+  },
+  "created_at": "2026-12-06T16:02:16Z",
+  "credit": null,
+  "duration": 66.63,
+  "end": 66.633333,
+  "hashtags": [
+    "#oceanmystery",
+    "#deepsea",
+    "#romanchetrench",
+    "#marinebiology"
+  ],
+  "hook": null,
+  "id": "mysteries-20261206-1600-7e9f",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies Inside the Romanche Trench?",
+    "summary": "This episode explores the Romanche Trench, a deep ocean canyon splitting the Mid-Atlantic Ridge. It details how freezing Antarctic water flows through it, feeding ancient glass sponge fields and hydro-thermal vent ecosystems that influence global ocean circulation."
+  },
+  "tag": "clips-2026-12-06",
+  "title": "What Lies Inside the Romanche Trench?",
+  "watermarked": true
+}

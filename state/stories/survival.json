@@ -1,5 +1,13 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "The main character gets caught in a sudden corrosive acid storm in the city. After escaping the streets by climbing a fire escape, he breaks into a building only for ceiling pipes to burst, sending a wave of acidic sludge straight toward him.",
+      "The boy escapes the sludge wave by jumping into a stairwell, where he improvises basic protection with baking soda and tape. As the lower stairs collapse, he runs upward to the top floor, only for the acid-melted roof to cave in and pin him to the floor."
+    ],
+    "title": "Acid Rain Crisis"
+  },
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -33,9 +41,11 @@
     "Giant Sinkhole",
     "Nuclear Meltdown",
     "Nuclear Meltdown",
-    "Nuclear Meltdown"
+    "Nuclear Meltdown",
+    "Acid Rain Crisis",
+    "Acid Rain Crisis"
   ],
   "made": {
-    "2026-12-05": 2
+    "2026-12-06": 2
   }
 }
