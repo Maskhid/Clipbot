@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261206-2131-4411.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I should have never cleaned off that ceiling fan."
+  },
+  "created_at": "2026-12-06T21:33:02Z",
+  "credit": null,
+  "duration": 70.5,
+  "end": 70.5,
+  "hashtags": [
+    "#creepystory",
+    "#shortscarystories",
+    "#horrorstories",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261206-2131-4411",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Marks on the Fan",
+    "summary": "A woman living alone in a high-ceiling loft discovers fresh finger marks on top of her ceiling fan blades. After cleaning them off, she awakens to the fan swaying in the dark under a heavy presence. The next morning, she finds a bare human footprint pressed upside down into the dust."
+  },
+  "tag": "clips-2026-12-06",
+  "title": "The Marks on the Fan",
+  "watermarked": true
+}
