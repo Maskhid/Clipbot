@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261207-1743-060e.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The train brakes just failed and the bridge ahead is completely destroyed! Can you survive this runaway nightmare?"
+  },
+  "created_at": "2026-12-07T17:45:26Z",
+  "credit": null,
+  "duration": 49.17,
+  "end": 49.166667,
+  "hashtags": [
+    "#survivalskills",
+    "#storytime",
+    "#runawaytrain",
+    "#animation"
+  ],
+  "hook": null,
+  "id": "survival-20261207-1743-060e",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 1,
+    "series": "Runaway Freight Train",
+    "summary": "The main character gets trapped in a runaway train car heading toward a destroyed bridge. He climbs onto the exterior to reach the front engine, but after leaping between cars, the steel coupling breaks and leaves him hanging over the tracks by one hand."
+  },
+  "tag": "clips-2026-12-07",
+  "title": "Runaway Freight Train - Part 1",
+  "watermarked": true
+}

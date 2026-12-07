@@ -1,12 +1,11 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "The main character gets caught in a sudden corrosive acid storm in the city. After escaping the streets by climbing a fire escape, he breaks into a building only for ceiling pipes to burst, sending a wave of acidic sludge straight toward him.",
-      "The boy escapes the sludge wave by jumping into a stairwell, where he improvises basic protection with baking soda and tape. As the lower stairs collapse, he runs upward to the top floor, only for the acid-melted roof to cave in and pin him to the floor."
+      "The main character gets trapped in a runaway train car heading toward a destroyed bridge. He climbs onto the exterior to reach the front engine, but after leaping between cars, the steel coupling breaks and leaves him hanging over the tracks by one hand."
     ],
-    "title": "Acid Rain Crisis"
+    "title": "Runaway Freight Train"
   },
   "history": [
     "Subway Flood",
@@ -43,9 +42,11 @@
     "Nuclear Meltdown",
     "Nuclear Meltdown",
     "Acid Rain Crisis",
-    "Acid Rain Crisis"
+    "Acid Rain Crisis",
+    "Acid Rain Crisis",
+    "Runaway Freight Train"
   ],
   "made": {
-    "2026-12-06": 2
+    "2026-12-07": 2
   }
 }

@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261207-1832-910d.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Never ignore your car's safety warnings after dark... Watch till the end."
+  },
+  "created_at": "2026-12-07T18:34:23Z",
+  "credit": null,
+  "duration": 79.07,
+  "end": 79.066667,
+  "hashtags": [
+    "#creepystories",
+    "#scarytok",
+    "#horrorstories",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261207-1832-910d",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Backup Camera",
+    "summary": "The narrator notices a shadow figure appearing on his car's backup camera feed that isn't visible in real life. After fleeing into his home, his phone alerts him at 3 AM that the car camera is active, displaying a view of his second-floor bedroom window from the outside as something approaches."
+  },
+  "tag": "clips-2026-12-07",
+  "title": "The Backup Camera",
+  "watermarked": true
+}
