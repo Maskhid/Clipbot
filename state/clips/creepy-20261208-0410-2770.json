@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261208-0410-2770.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Never leave your Bluetooth open at night... you never know what wants to connect."
+  },
+  "created_at": "2026-12-08T04:13:00Z",
+  "credit": null,
+  "duration": 74.7,
+  "end": 74.7,
+  "hashtags": [
+    "#creepypasta",
+    "#scarystories",
+    "#horrorstories",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261208-0410-2770",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Speaker Connection",
+    "summary": "The protagonist's Bluetooth speaker connects to an unknown device while his phone's Bluetooth is off. The speaker plays live audio of a whisper coming from right behind his head."
+  },
+  "tag": "clips-2026-12-08",
+  "title": "The Speaker Connection",
+  "watermarked": true
+}

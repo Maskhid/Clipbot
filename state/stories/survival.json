@@ -1,12 +1,5 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "The main character gets trapped in a runaway train car heading toward a destroyed bridge. He climbs onto the exterior to reach the front engine, but after leaping between cars, the steel coupling breaks and leaves him hanging over the tracks by one hand."
-    ],
-    "title": "Runaway Freight Train"
-  },
+  "arc": {},
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -44,9 +37,11 @@
     "Acid Rain Crisis",
     "Acid Rain Crisis",
     "Acid Rain Crisis",
+    "Runaway Freight Train",
+    "Runaway Freight Train",
     "Runaway Freight Train"
   ],
   "made": {
-    "2026-12-07": 2
+    "2026-12-08": 2
   }
 }
