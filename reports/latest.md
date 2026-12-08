@@ -1,13 +1,13 @@
 # ClipBot performance — last 7 days
-_Generated Mon 07 Dec 2026 20:16 UTC · views are counted so far, so very new posts look smaller._
+_Generated Tue 08 Dec 2026 19:07 UTC · views are counted so far, so very new posts look smaller._
 
 ## Verdict
 
 - **Winning platform: Instagram**, 66 views per post on average.
 - YouTube: 3% of the leader's views per post (8 posts).
 - Most followers gained per account: **Instagram** (+0).
-- Same clip, head-to-head (25 clips): Instagram 25. This is the fairest comparison.
-- Best brand: **mysteries** (122 views/post).
+- Same clip, head-to-head (20 clips): Instagram 20. This is the fairest comparison.
+- Best brand: **mysteries** (121 views/post).
 
 ## By platform
 
@@ -15,17 +15,17 @@ _Generated Mon 07 Dec 2026 20:16 UTC · views are counted so far, so very new po
 |---|---:|---:|---:|---:|---:|
 | YouTube | 1 | 8 | 18 | 2 | 0 |
 | TikTok | 2 | 0 | – | – | 0 |
-| Instagram | 5 | 49 | 3,271 | 66 | 4 |
+| Instagram | 5 | 49 | 3,259 | 66 | 4 |
 | Facebook | 1 | 0 | – | – | 0 |
 
 ## By brand
 
 | Brand | Posts | Views | Views/post | Followers gained |
 |---|---:|---:|---:|---:|
-| mysteries | 14 | 1,711 | 122 | 3 |
+| mysteries | 14 | 1,694 | 121 | 3 |
 | peakgaminggt | 16 | 1,155 | 72 | 1 |
-| creepy | 14 | 269 | 19 | 0 |
-| survival | 13 | 154 | 11 | 0 |
+| creepy | 14 | 287 | 20 | 0 |
+| survival | 13 | 141 | 10 | 0 |
 | lhm | 0 | – | – | 0 |
 
 ## By account
@@ -33,9 +33,9 @@ _Generated Mon 07 Dec 2026 20:16 UTC · views are counted so far, so very new po
 | Account | Platform | Posts | Views | Median | Engagement | Followers | Gained | Best post |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | peakgaminggt_ig | instagram | 8 | 1,137 | 149 | 0.4% | 6 | 1 | [235](https://www.instagram.com/reel/Dge3fZxotxw/) |
-| mysteries_ig | instagram | 14 | 1,711 | 117 | 1.1% | 5 | 3 | [186](https://www.instagram.com/reel/DgjG9iuufDZ/) |
-| creepy_ig | instagram | 14 | 269 | 6 | 0.7% | 0 | 0 | [109](https://www.instagram.com/reel/DgloHT8z33i/) |
-| survival_ig | instagram | 13 | 154 | 11 | 0.6% | 0 | 0 | [22](https://www.instagram.com/reel/DgoJcPlhuVB/) |
+| mysteries_ig | instagram | 14 | 1,694 | 117 | 1.2% | 5 | 3 | [186](https://www.instagram.com/reel/DgjG9iuufDZ/) |
+| creepy_ig | instagram | 14 | 287 | 6 | 0.7% | 0 | 0 | [109](https://www.instagram.com/reel/DgloHT8z33i/) |
+| survival_ig | instagram | 13 | 141 | 10 | 0.0% | 0 | 0 | [23](https://www.instagram.com/reel/DgoJcPlhuVB/) |
 | peakgaminggt_yt | youtube | 8 | 18 | 2 | 0.0% | 0 | 0 | [5](https://youtube.com/shorts/CzxLbtbNqjE) |
 | peakgaminggt_tt | tiktok | 0 | – | – | – | 7 | 0 | – |
 | peakgaminggt_fb | facebook | 0 | – | – | – | 1 | 0 | – |
