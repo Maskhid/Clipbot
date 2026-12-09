@@ -1,5 +1,13 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "A massive earthquake hits while the boy is on the 80th floor of a skyscraper. After surviving shattered glass and snapping elevators, he reaches the emergency stairs only to find fire and collapsing steps. A violent aftershock snaps the railing he is holding onto.",
+      "After catching himself on the 72nd floor landing, the boy enters a flooded utility level threatened by live electrical cables. He traverses pipes to reach a sheared exterior wall and leaps for a swinging window-washing platform, but its cable clamp snaps."
+    ],
+    "title": "Shattered Skyscraper"
+  },
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -39,9 +47,11 @@
     "Acid Rain Crisis",
     "Runaway Freight Train",
     "Runaway Freight Train",
-    "Runaway Freight Train"
+    "Runaway Freight Train",
+    "Shattered Skyscraper",
+    "Shattered Skyscraper"
   ],
   "made": {
-    "2026-12-08": 2
+    "2026-12-09": 2
   }
 }
