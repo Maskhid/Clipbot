@@ -1,12 +1,11 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "A massive earthquake hits while the boy is on the 80th floor of a skyscraper. After surviving shattered glass and snapping elevators, he reaches the emergency stairs only to find fire and collapsing steps. A violent aftershock snaps the railing he is holding onto.",
-      "After catching himself on the 72nd floor landing, the boy enters a flooded utility level threatened by live electrical cables. He traverses pipes to reach a sheared exterior wall and leaps for a swinging window-washing platform, but its cable clamp snaps."
+      "Caught on an open highway during a catastrophic supercell hailstorm, the boy hides under a truck that begins collapsing. He sprints across the road to a concrete drainage pipe, only for a giant ice boulder to crash down and trap him inside in total darkness."
     ],
-    "title": "Shattered Skyscraper"
+    "title": "Deadly Hailstorm"
   },
   "history": [
     "Subway Flood",
@@ -49,9 +48,11 @@
     "Runaway Freight Train",
     "Runaway Freight Train",
     "Shattered Skyscraper",
-    "Shattered Skyscraper"
+    "Shattered Skyscraper",
+    "Shattered Skyscraper",
+    "Deadly Hailstorm"
   ],
   "made": {
-    "2026-12-09": 2
+    "2026-12-10": 2
   }
 }
