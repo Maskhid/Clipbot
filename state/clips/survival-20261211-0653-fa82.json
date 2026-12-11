@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261211-0653-fa82.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Trapped in total darkness as freezing floodwater rises—can you escape before the pipe fills up?"
+  },
+  "created_at": "2026-12-11T06:54:58Z",
+  "credit": null,
+  "duration": 56.93,
+  "end": 56.933333,
+  "hashtags": [
+    "#SurviveThis",
+    "#DeadlyHailstorm",
+    "#SurvivalStory",
+    "#ChooseToSurvive"
+  ],
+  "hook": null,
+  "id": "survival-20261211-0653-fa82",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Deadly Hailstorm",
+    "summary": "Trapped in the drainage pipe, the boy discovers flash flood meltwater is rapidly filling the tunnel. He wades toward the other exit only to find it blocked by locked iron bars. As the water reaches his chest, he spots an overhead maintenance ladder just as another massive hail strike cracks the manhole cover open."
+  },
+  "tag": "clips-2026-12-11",
+  "title": "Deadly Hailstorm - Part 2",
+  "watermarked": true
+}

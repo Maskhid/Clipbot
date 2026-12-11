@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261211-0750-e016.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I hadn't left my apartment all week, so why was my coat soaked every morning?"
+  },
+  "created_at": "2026-12-11T07:52:15Z",
+  "credit": null,
+  "duration": 68.77,
+  "end": 68.77,
+  "hashtags": [
+    "#creepystory",
+    "#shortscarystories",
+    "#horrorstory",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261211-0750-e016",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Wet Coat",
+    "summary": "A woman living alone notices her wool coat is dripping wet every morning despite not leaving her home. When she stays up to monitor her locked apartment, the coat animates on its own and speaks to her."
+  },
+  "tag": "clips-2026-12-11",
+  "title": "The Wet Coat",
+  "watermarked": true
+}

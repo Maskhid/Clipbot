@@ -1,12 +1,5 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "Caught on an open highway during a catastrophic supercell hailstorm, the boy hides under a truck that begins collapsing. He sprints across the road to a concrete drainage pipe, only for a giant ice boulder to crash down and trap him inside in total darkness."
-    ],
-    "title": "Deadly Hailstorm"
-  },
+  "arc": {},
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -50,9 +43,11 @@
     "Shattered Skyscraper",
     "Shattered Skyscraper",
     "Shattered Skyscraper",
+    "Deadly Hailstorm",
+    "Deadly Hailstorm",
     "Deadly Hailstorm"
   ],
   "made": {
-    "2026-12-10": 2
+    "2026-12-11": 2
   }
 }
