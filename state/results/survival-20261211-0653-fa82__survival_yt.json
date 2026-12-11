@@ -1,0 +1,13 @@
+{
+  "account": "survival_yt",
+  "attempts": 1,
+  "clip_id": "survival-20261211-0653-fa82",
+  "dry_run": false,
+  "job_id": "survival-20261211-0653-fa82__survival_yt",
+  "platform": "youtube",
+  "post_id": null,
+  "posted_at": "2026-12-11T18:30:40Z",
+  "remote_id": "manual",
+  "status": "posted",
+  "url": "https://github.com/Maskhid/Clipbot/releases/download/clips-2026-12-11/survival-20261211-0653-fa82.mp4"
+}
