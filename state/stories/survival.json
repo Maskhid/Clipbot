@@ -1,5 +1,13 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "While exploring a deep limestone cavern, a massive rockfall seals the only exit. As choking dust fills the room, an underground flash flood bursts through the floor, forcing the boy to climb a crumbling vertical rock chimney.",
+      "The boy climbs into a narrow rock fissure just as floodwater rushes below, losing his headlamp but lighting a glowstick. He navigates a deadly carbon dioxide pocket and sheds his trapped backpack to escape onto a crumbling ledge over an abyss."
+    ],
+    "title": "Deep Cave Trap"
+  },
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -45,9 +53,11 @@
     "Shattered Skyscraper",
     "Deadly Hailstorm",
     "Deadly Hailstorm",
-    "Deadly Hailstorm"
+    "Deadly Hailstorm",
+    "Deep Cave Trap",
+    "Deep Cave Trap"
   ],
   "made": {
-    "2026-12-11": 2
+    "2026-12-12": 2
   }
 }

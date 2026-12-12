@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261212-0755-4fe9.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I should have never looked through the door after turning off the lights."
+  },
+  "created_at": "2026-12-12T07:56:41Z",
+  "credit": null,
+  "duration": 69.23,
+  "end": 69.233008,
+  "hashtags": [
+    "#creepystory",
+    "#shortscarystories",
+    "#horrorstory",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261212-0755-4fe9",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Peephole Reflection",
+    "summary": "During his nightly routine, a man looks through his front door peephole while the building hallway is dark. The curved glass reflects the dim interior behind him, revealing that his bedroom door has opened. Through the reflection, he watches a shadowy figure step out and approach him until he feels breath against his neck."
+  },
+  "tag": "clips-2026-12-12",
+  "title": "The Peephole Reflection",
+  "watermarked": true
+}
