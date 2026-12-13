@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261213-0606-fe0f.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Over 100,000 ghost ships and ancient Stone Age mega-structures sit untouched at the bottom of the Baltic Sea."
+  },
+  "created_at": "2026-12-13T06:08:45Z",
+  "credit": null,
+  "duration": 68.27,
+  "end": 68.266667,
+  "hashtags": [
+    "#balticsea",
+    "#shipwreck",
+    "#deepsea",
+    "#oceanmysteries"
+  ],
+  "hook": null,
+  "id": "mysteries-20261213-0606-fe0f",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Baltic Sea?",
+    "summary": "Explored the Baltic Sea floor, revealing why its brackish, oxygen-poor water preserves over 100,000 ancient wooden shipwrecks. Covered the recent discovery of a 10,000-year-old submerged hunting wall and forgotten World War II munition dumps."
+  },
+  "tag": "clips-2026-12-13",
+  "title": "What Lies at the Bottom of the Baltic Sea?",
+  "watermarked": true
+}

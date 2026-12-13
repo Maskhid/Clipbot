@@ -1,12 +1,11 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "While exploring a deep limestone cavern, a massive rockfall seals the only exit. As choking dust fills the room, an underground flash flood bursts through the floor, forcing the boy to climb a crumbling vertical rock chimney.",
-      "The boy climbs into a narrow rock fissure just as floodwater rushes below, losing his headlamp but lighting a glowstick. He navigates a deadly carbon dioxide pocket and sheds his trapped backpack to escape onto a crumbling ledge over an abyss."
+      "While hiking in a narrow slot canyon under clear skies, a sudden flash flood from an upstream storm strikes. You spot a high ledge and leap up just in time, but the violent surge hits beneath your dangling boots and your grip begins to slip."
     ],
-    "title": "Deep Cave Trap"
+    "title": "Flash Flood Canyon"
   },
   "history": [
     "Subway Flood",
@@ -55,9 +54,11 @@
     "Deadly Hailstorm",
     "Deadly Hailstorm",
     "Deep Cave Trap",
-    "Deep Cave Trap"
+    "Deep Cave Trap",
+    "Deep Cave Trap",
+    "Flash Flood Canyon"
   ],
   "made": {
-    "2026-12-12": 2
+    "2026-12-13": 2
   }
 }
