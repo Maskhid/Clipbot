@@ -49,9 +49,11 @@
     "The Ceiling Hatch",
     "The Peephole Reflection",
     "The Fourth Key",
-    "The Breaker Switch"
+    "The Breaker Switch",
+    "The Compass Needle",
+    "The Safety Sensor"
   ],
   "made": {
-    "2026-12-13": 2
+    "2026-12-14": 2
   }
 }

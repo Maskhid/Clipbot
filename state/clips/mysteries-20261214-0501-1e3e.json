@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261214-0501-1e3e.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Thousands of miles from civilization lies Earth's ultimate graveyard for spacecraft."
+  },
+  "created_at": "2026-12-14T05:04:18Z",
+  "credit": null,
+  "duration": 74.43,
+  "end": 74.433333,
+  "hashtags": [
+    "#pointnemo",
+    "#deepsea",
+    "#spaceexploration",
+    "#oceanmysteries"
+  ],
+  "hook": null,
+  "id": "mysteries-20261214-0501-1e3e",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of Point Nemo?",
+    "summary": "Explored Point Nemo, the oceanic pole of inaccessibility four thousand meters deep in the South Pacific. Revealed that this biological desert serves as the world's spacecraft cemetery, holding hundreds of fallen spacecraft including Mir and the future ISS."
+  },
+  "tag": "clips-2026-12-14",
+  "title": "What Lies at the Bottom of Point Nemo?",
+  "watermarked": true
+}

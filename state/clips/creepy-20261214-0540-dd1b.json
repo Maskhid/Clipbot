@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261214-0540-dd1b.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Every night at 3 AM, my garage door opened itself. Last night, I stayed in the dark to see why."
+  },
+  "created_at": "2026-12-14T05:42:38Z",
+  "credit": null,
+  "duration": 65.8,
+  "end": 65.8,
+  "hashtags": [
+    "#creepystories",
+    "#scarytok",
+    "#horrorstories",
+    "#shortscarystories"
+  ],
+  "hook": null,
+  "id": "creepy-20261214-0540-dd1b",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Safety Sensor",
+    "summary": "A homeowner waits inside his dark garage to find out why the door's safety reversal triggers every night at 3 AM. He shines a flashlight on the sensor and spots inhuman fingers emerging through a crack in the foundation. The entity breaks the safety beam to keep the door open, whispering its gratitude from beneath the floor."
+  },
+  "tag": "clips-2026-12-14",
+  "title": "The Safety Sensor",
+  "watermarked": true
+}

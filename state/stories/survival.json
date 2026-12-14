@@ -1,12 +1,5 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "While hiking in a narrow slot canyon under clear skies, a sudden flash flood from an upstream storm strikes. You spot a high ledge and leap up just in time, but the violent surge hits beneath your dangling boots and your grip begins to slip."
-    ],
-    "title": "Flash Flood Canyon"
-  },
+  "arc": {},
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -56,9 +49,11 @@
     "Deep Cave Trap",
     "Deep Cave Trap",
     "Deep Cave Trap",
+    "Flash Flood Canyon",
+    "Flash Flood Canyon",
     "Flash Flood Canyon"
   ],
   "made": {
-    "2026-12-13": 2
+    "2026-12-14": 2
   }
 }
