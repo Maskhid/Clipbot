@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261215-1102-f21e.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "A five-thousand-foot dust wall turns day into total darkness. Could you survive the first two minutes?"
+  },
+  "created_at": "2026-12-15T11:04:14Z",
+  "credit": null,
+  "duration": 55.3,
+  "end": 55.3,
+  "hashtags": [
+    "#survival",
+    "#duststorm",
+    "#haboob",
+    "#survivethis"
+  ],
+  "hook": null,
+  "id": "survival-20261215-1102-f21e",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 1,
+    "series": "Deadly Dust Wall",
+    "summary": "A massive dust wall strikes a desert highway, forcing the boy to seek shelter in an abandoned motel. He manages to break inside before total zero-visibility hits, but the building's ventilation system begins filling the sealed lobby with choking dust."
+  },
+  "tag": "clips-2026-12-15",
+  "title": "Deadly Dust Wall - Part 1",
+  "watermarked": true
+}

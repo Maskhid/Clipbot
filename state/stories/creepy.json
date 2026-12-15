@@ -51,9 +51,11 @@
     "The Fourth Key",
     "The Breaker Switch",
     "The Compass Needle",
-    "The Safety Sensor"
+    "The Safety Sensor",
+    "The Wall Scanner",
+    "The Memory Foam"
   ],
   "made": {
-    "2026-12-14": 2
+    "2026-12-15": 2
   }
 }

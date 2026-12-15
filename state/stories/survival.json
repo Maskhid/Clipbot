@@ -1,5 +1,13 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "A massive dust wall strikes a desert highway, forcing the boy to seek shelter in an abandoned motel. He manages to break inside before total zero-visibility hits, but the building's ventilation system begins filling the sealed lobby with choking dust.",
+      "Inside the motel, the boy shuts off the main power breaker to stop the dust-blowing vents and barricades himself inside a windowless bathroom. Just as he seals the door gap, gale-force winds rip the metal roof off the building, exposing him directly to the raging haboob."
+    ],
+    "title": "Deadly Dust Wall"
+  },
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -51,9 +59,11 @@
     "Deep Cave Trap",
     "Flash Flood Canyon",
     "Flash Flood Canyon",
-    "Flash Flood Canyon"
+    "Flash Flood Canyon",
+    "Deadly Dust Wall",
+    "Deadly Dust Wall"
   ],
   "made": {
-    "2026-12-14": 2
+    "2026-12-15": 2
   }
 }

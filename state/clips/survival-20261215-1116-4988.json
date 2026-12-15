@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261215-1116-4988.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The motel was supposed to be safe until the air vents attacked... and then the roof gave out."
+  },
+  "created_at": "2026-12-15T11:17:21Z",
+  "credit": null,
+  "duration": 55.0,
+  "end": 55.0,
+  "hashtags": [
+    "#survivethis",
+    "#duststorm",
+    "#survivalstory",
+    "#haboob"
+  ],
+  "hook": null,
+  "id": "survival-20261215-1116-4988",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Deadly Dust Wall",
+    "summary": "Inside the motel, the boy shuts off the main power breaker to stop the dust-blowing vents and barricades himself inside a windowless bathroom. Just as he seals the door gap, gale-force winds rip the metal roof off the building, exposing him directly to the raging haboob."
+  },
+  "tag": "clips-2026-12-15",
+  "title": "Deadly Dust Wall - Part 2",
+  "watermarked": true
+}

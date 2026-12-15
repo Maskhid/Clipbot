@@ -1,0 +1,35 @@
+{
+  "asset": "mysteries-20261215-1128-4d7f.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "More than a mile deep, Lake Baikal hides mud volcanoes, frozen gas, and creatures found nowhere else on Earth."
+  },
+  "created_at": "2026-12-15T11:30:29Z",
+  "credit": null,
+  "duration": 78.63,
+  "end": 78.633008,
+  "hashtags": [
+    "#lakebaikal",
+    "#deepunknown",
+    "#oceanmysteries",
+    "#abyss",
+    "#earthmysteries"
+  ],
+  "hook": null,
+  "id": "mysteries-20261215-1128-4d7f",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of Lake Baikal?",
+    "summary": "The video explores the extreme depths of Lake Baikal, the world's deepest and oldest lake. It reveals the lake's unique rift environment, scaleless translucent fish, methane hydrate formations, and active hydrothermal vents. It ends by exploring how tectonic forces are slowly turning the lake into an ocean."
+  },
+  "tag": "clips-2026-12-15",
+  "title": "What Lies at the Bottom of Lake Baikal?",
+  "watermarked": true
+}
