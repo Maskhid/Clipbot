@@ -53,9 +53,11 @@
     "The Compass Needle",
     "The Safety Sensor",
     "The Wall Scanner",
-    "The Memory Foam"
+    "The Memory Foam",
+    "The Second User",
+    "The Dual Blanket"
   ],
   "made": {
-    "2026-12-15": 2
+    "2026-12-16": 2
   }
 }

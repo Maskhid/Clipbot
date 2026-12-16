@@ -1,12 +1,11 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "A massive dust wall strikes a desert highway, forcing the boy to seek shelter in an abandoned motel. He manages to break inside before total zero-visibility hits, but the building's ventilation system begins filling the sealed lobby with choking dust.",
-      "Inside the motel, the boy shuts off the main power breaker to stop the dust-blowing vents and barricades himself inside a windowless bathroom. Just as he seals the door gap, gale-force winds rip the metal roof off the building, exposing him directly to the raging haboob."
+      "The ocean suddenly recedes miles offshore as a massive tsunami approaches the harbor. The boy flees the gridlocked town and attempts to climb a cliffside lighthouse, but the access ladder snaps just as the colossal wave reaches the shore."
     ],
-    "title": "Deadly Dust Wall"
+    "title": "Tsunami Wall"
   },
   "history": [
     "Subway Flood",
@@ -61,9 +60,11 @@
     "Flash Flood Canyon",
     "Flash Flood Canyon",
     "Deadly Dust Wall",
-    "Deadly Dust Wall"
+    "Deadly Dust Wall",
+    "Deadly Dust Wall",
+    "Tsunami Wall"
   ],
   "made": {
-    "2026-12-15": 2
+    "2026-12-16": 2
   }
 }

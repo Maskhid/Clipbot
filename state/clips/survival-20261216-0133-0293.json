@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261216-0133-0293.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The roof just ripped off in the middle of a haboob. Here is how to survive."
+  },
+  "created_at": "2026-12-16T01:35:00Z",
+  "credit": null,
+  "duration": 57.03,
+  "end": 57.033333,
+  "hashtags": [
+    "#survivethis",
+    "#duststorm",
+    "#survivaltips",
+    "#haboob"
+  ],
+  "hook": null,
+  "id": "survival-20261216-0133-0293",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 3,
+    "series": "Deadly Dust Wall",
+    "summary": "Exposed after the roof is ripped off, the boy dives into a cast-iron bathtub and shields himself with a ripped wooden door. He survives flying debris, static electricity discharges, and a collapsing wall before the storm passes, leaving him victorious in the desert sunlight."
+  },
+  "tag": "clips-2026-12-16",
+  "title": "Deadly Dust Wall - Part 3",
+  "watermarked": true
+}
