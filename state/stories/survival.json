@@ -1,12 +1,5 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "The ocean suddenly recedes miles offshore as a massive tsunami approaches the harbor. The boy flees the gridlocked town and attempts to climb a cliffside lighthouse, but the access ladder snaps just as the colossal wave reaches the shore."
-    ],
-    "title": "Tsunami Wall"
-  },
+  "arc": {},
   "history": [
     "Subway Flood",
     "Subway Flood",
@@ -62,9 +55,11 @@
     "Deadly Dust Wall",
     "Deadly Dust Wall",
     "Deadly Dust Wall",
+    "Tsunami Wall",
+    "Tsunami Wall",
     "Tsunami Wall"
   ],
   "made": {
-    "2026-12-16": 2
+    "2026-12-17": 2
   }
 }

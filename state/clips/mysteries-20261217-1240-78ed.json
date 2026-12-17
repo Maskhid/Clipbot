@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261217-1240-78ed.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Miles beneath the ocean lies a toxic lake where creatures are mummified instantly. Would you visit the Jacuzzi of Despair?"
+  },
+  "created_at": "2026-12-17T12:42:53Z",
+  "credit": null,
+  "duration": 67.77,
+  "end": 67.766667,
+  "hashtags": [
+    "#deepsea",
+    "#oceanmysteries",
+    "#marinebiology",
+    "#abyss"
+  ],
+  "hook": null,
+  "id": "mysteries-20261217-1240-78ed",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of Deep Sea Brine Pools?",
+    "summary": "This episode explores the hypersaline brine pools at the bottom of the Gulf of Mexico, detailing how their toxic, super-dense water creates undersea lakes that mummify creatures while supporting alien-like chemosynthetic life."
+  },
+  "tag": "clips-2026-12-17",
+  "title": "What Lies at the Bottom of Deep Sea Brine Pools?",
+  "watermarked": true
+}

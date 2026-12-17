@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261217-1227-be9f.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The deepest point in the Indian Ocean hides creatures found nowhere else on Earth."
+  },
+  "created_at": "2026-12-17T12:29:17Z",
+  "credit": null,
+  "duration": 66.6,
+  "end": 66.6,
+  "hashtags": [
+    "#javatrench",
+    "#deepsea",
+    "#oceanmysteries",
+    "#hadalzone"
+  ],
+  "hook": null,
+  "id": "mysteries-20261217-1227-be9f",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Java Trench?",
+    "summary": "The video explores the depths of the Java Trench in the Indian Ocean. It reveals extreme survival at over 24,000 feet, highlighting mysterious bioluminescent jellyfish, hadal snailfish, and newly discovered stalked sea creatures."
+  },
+  "tag": "clips-2026-12-17",
+  "title": "What Lies at the Bottom of the Java Trench?",
+  "watermarked": true
+}

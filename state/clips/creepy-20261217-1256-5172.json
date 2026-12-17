@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261217-1256-5172.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I live alone, but my bathroom scale records a new weigh-in every night at 3 AM."
+  },
+  "created_at": "2026-12-17T12:58:39Z",
+  "credit": null,
+  "duration": 81.9,
+  "end": 81.9,
+  "hashtags": [
+    "#creepystory",
+    "#shortscarystories",
+    "#aftermidnight",
+    "#horrorcommunity"
+  ],
+  "hook": null,
+  "id": "creepy-20261217-1256-5172",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Smart Scale",
+    "summary": "A man living alone receives nightly notifications from his smart bathroom scale logging an unknown user. When he investigates at 3 AM, he witnesses condensation footprints appear on the empty scale before his app alerts him that a second person has just stepped up beside him in the doorway."
+  },
+  "tag": "clips-2026-12-17",
+  "title": "The Smart Scale",
+  "watermarked": true
+}
