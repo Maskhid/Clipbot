@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261218-1207-8d75.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "An ocean made of liquid methane a billion miles from Earth holds secrets we are only beginning to understand."
+  },
+  "created_at": "2026-12-18T12:09:04Z",
+  "credit": null,
+  "duration": 84.3,
+  "end": 84.3,
+  "hashtags": [
+    "#titan",
+    "#spaceexploration",
+    "#astronomy",
+    "#deepunknown"
+  ],
+  "hook": null,
+  "id": "mysteries-20261218-1207-8d75",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of Kraken Mare?",
+    "summary": "This episode explores Kraken Mare, the largest liquid methane sea on Saturn's moon Titan. It details the freezing ethane-methane composition, the organic sludge seafloor, and the unexplained mystery of Titan's disappearing magic islands."
+  },
+  "tag": "clips-2026-12-18",
+  "title": "What Lies at the Bottom of Kraken Mare?",
+  "watermarked": true
+}

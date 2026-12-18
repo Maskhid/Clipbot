@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261218-1252-8b40.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I thought I was just sleepwalking into the kitchen every night."
+  },
+  "created_at": "2026-12-18T12:53:59Z",
+  "credit": null,
+  "duration": 78.63,
+  "end": 78.633333,
+  "hashtags": [
+    "#creepystories",
+    "#scarystories",
+    "#shortscarystories",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261218-1252-8b40",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Fridge Magnets",
+    "summary": "A man notices the alphabet magnets on his fridge rearrange every night to match the exact minute he wakes up. To prove he is sleepwalking, he coats the kitchen floor in flour, only to find the flour untouched and something living beneath the refrigerator moving the letters."
+  },
+  "tag": "clips-2026-12-18",
+  "title": "The Fridge Magnets",
+  "watermarked": true
+}

@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261218-1232-0f9d.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I kept waking up boiling hot in an empty house. I finally figured out who was turning the dial."
+  },
+  "created_at": "2026-12-18T12:34:23Z",
+  "credit": null,
+  "duration": 77.3,
+  "end": 77.3,
+  "hashtags": [
+    "#creepystory",
+    "#shortscarystories",
+    "#horrorstories",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261218-1232-0f9d",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Thermostat Dial",
+    "summary": "A man living alone keeps finding his manual thermostat turned all the way up to eighty-five degrees every night. To catch whoever is doing it, he covers the dial in white powder, expecting fingerprints on the front. When he investigates at 3 AM, he finds the powder untouched, but pale fingers reaching out from the drywall behind the casing to turn it from inside the wall."
+  },
+  "tag": "clips-2026-12-18",
+  "title": "The Thermostat Dial",
+  "watermarked": true
+}
