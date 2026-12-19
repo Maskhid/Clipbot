@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Third Shift",
-    "The Knocking Wall",
     "The Photo at 2:15 AM",
     "The Second Peephole",
     "The Passenger Warning",
@@ -59,9 +57,11 @@
     "The Smart Scale",
     "The Mail Slot",
     "The Thermostat Dial",
-    "The Fridge Magnets"
+    "The Fridge Magnets",
+    "The Lowest Shelf",
+    "The Humidifier Mist"
   ],
   "made": {
-    "2026-12-18": 2
+    "2026-12-19": 2
   }
 }

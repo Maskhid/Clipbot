@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261219-1201-2482.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I thought the vibrations from the street were shifting my books. I should have checked behind the wall sooner."
+  },
+  "created_at": "2026-12-19T12:03:25Z",
+  "credit": null,
+  "duration": 69.47,
+  "end": 69.466667,
+  "hashtags": [
+    "#scarystories",
+    "#creepytok",
+    "#urbanhorror",
+    "#shortscarystory"
+  ],
+  "hook": null,
+  "id": "creepy-20261219-1201-2482",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Lowest Shelf",
+    "summary": "A man living alone notices a heavy dictionary repeatedly pushed outward on his lowest bookshelf. After realizing the book was being pushed from behind, he moves the bookcase and finds a cutout leading into the wall cavity. Inside the darkness rests a small stool facing into his room and his missing spare key."
+  },
+  "tag": "clips-2026-12-19",
+  "title": "The Lowest Shelf",
+  "watermarked": true
+}

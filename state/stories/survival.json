@@ -1,15 +1,13 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "A corrosive green chemical fog spills into the city streets. The protagonist flees toward a high-rise building, finds the doors locked, and climbs an exterior fire escape. A rusted step breaks, leaving them hanging by one arm above the rising deadly gas.",
-      "The protagonist pulls himself up from the failing fire escape and slips into an office building, only to discover the ventilation fans are pumping the toxic gas inside. He protects his airway with a wet sleeve, smashes open a locked stairwell door with an axe, and runs inside, only to find the rooftop exit chained shut while the mist rises behind him."
+      "While crossing a frozen bay, the ice sheet cracks beneath you and fractures into drifting floes. You manage to leap across widening gaps to stay dry, but a sudden blizzard hits and a massive creature bumps your melting ice chunk, splitting it in half."
     ],
-    "title": "Toxic Fog Surge"
+    "title": "Arctic Icebreak"
   },
   "history": [
-    "Subway Flood",
     "Subway Flood",
     "Subway Flood",
     "Toxic Green Fog",
@@ -67,9 +65,11 @@
     "Tsunami Wall",
     "Tsunami Wall",
     "Toxic Fog Surge",
-    "Toxic Fog Surge"
+    "Toxic Fog Surge",
+    "Toxic Fog Surge",
+    "Arctic Icebreak"
   ],
   "made": {
-    "2026-12-18": 2
+    "2026-12-19": 2
   }
 }
