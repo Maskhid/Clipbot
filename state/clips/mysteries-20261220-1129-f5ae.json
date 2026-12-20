@@ -1,0 +1,35 @@
+{
+  "asset": "mysteries-20261220-1129-f5ae.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Deep beneath the Gulf of Mexico lie underwater volcanoes that spew boiling asphalt instead of lava—and life is thriving there."
+  },
+  "created_at": "2026-12-20T11:31:58Z",
+  "credit": null,
+  "duration": 71.37,
+  "end": 71.366667,
+  "hashtags": [
+    "#oceanmysteries",
+    "#deepsea",
+    "#marinelife",
+    "#sigsbeedeep",
+    "#sciencefacts"
+  ],
+  "hook": null,
+  "id": "mysteries-20261220-1129-f5ae",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Sigsbee Deep?",
+    "summary": "Explored the Sigsbee Deep in the Gulf of Mexico, focusing on the mysterious asphalt volcanoes and the formation of solid 'tar lilies'. Described the alien chemosynthetic ecosystem of tube worms and crabs thriving on toxic hydrocarbons without sunlight."
+  },
+  "tag": "clips-2026-12-20",
+  "title": "What Lies at the Bottom of the Sigsbee Deep?",
+  "watermarked": true
+}

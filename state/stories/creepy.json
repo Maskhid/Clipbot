@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Photo at 2:15 AM",
-    "The Second Peephole",
     "The Passenger Warning",
     "Recalculating Destination",
     "The Wrong Doorbell",
@@ -59,9 +57,11 @@
     "The Thermostat Dial",
     "The Fridge Magnets",
     "The Lowest Shelf",
-    "The Humidifier Mist"
+    "The Humidifier Mist",
+    "The Hallway Runner",
+    "The Sound Hole"
   ],
   "made": {
-    "2026-12-19": 2
+    "2026-12-20": 2
   }
 }

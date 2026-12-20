@@ -1,15 +1,6 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "While crossing a frozen bay, the ice sheet cracks beneath you and fractures into drifting floes. You manage to leap across widening gaps to stay dry, but a sudden blizzard hits and a massive creature bumps your melting ice chunk, splitting it in half."
-    ],
-    "title": "Arctic Icebreak"
-  },
+  "arc": {},
   "history": [
-    "Subway Flood",
-    "Subway Flood",
     "Toxic Green Fog",
     "Toxic Green Fog",
     "Toxic Green Fog",
@@ -67,9 +58,11 @@
     "Toxic Fog Surge",
     "Toxic Fog Surge",
     "Toxic Fog Surge",
+    "Arctic Icebreak",
+    "Arctic Icebreak",
     "Arctic Icebreak"
   ],
   "made": {
-    "2026-12-19": 2
+    "2026-12-20": 2
   }
 }
