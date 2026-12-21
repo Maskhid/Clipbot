@@ -1,9 +1,15 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "The viewer is trapped on a subway train when the river tunnel ruptures. After escaping the flooded car and climbing to street level, the viewer faces a locked security gate while water rises.",
+      "The viewer smashes the padlock with a heavy wrench found on a maintenance cart and escapes up the stairs to the street level, only to find the city outside in chaos."
+    ],
+    "title": "Subway Tunnel Panic"
+  },
   "history": [
     "Toxic Green Fog",
-    "Toxic Green Fog",
-    "Toxic Green Fog",
     "Infinite Blizzard",
     "Infinite Blizzard",
     "Infinite Blizzard",
@@ -60,9 +66,11 @@
     "Toxic Fog Surge",
     "Arctic Icebreak",
     "Arctic Icebreak",
-    "Arctic Icebreak"
+    "Arctic Icebreak",
+    "Subway Tunnel Panic",
+    "Subway Tunnel Panic"
   ],
   "made": {
-    "2026-12-20": 2
+    "2026-12-21": 2
   }
 }

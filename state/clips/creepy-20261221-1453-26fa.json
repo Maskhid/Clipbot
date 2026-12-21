@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261221-1453-26fa.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Never look down the drain when the water turns red."
+  },
+  "created_at": "2026-12-21T14:55:03Z",
+  "credit": null,
+  "duration": 45.07,
+  "end": 45.066667,
+  "hashtags": [
+    "#creepy",
+    "#horror",
+    "#scarystories",
+    "#storytime"
+  ],
+  "hook": null,
+  "id": "creepy-20261221-1453-26fa",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Tap Handle",
+    "summary": "A woman renting an isolated cabin discovers that the strange reddish water in her kitchen sink hides something living inside the pipes, culminating in a terrifying whisper from the drain."
+  },
+  "tag": "clips-2026-12-21",
+  "title": "The Tap Handle",
+  "watermarked": true
+}

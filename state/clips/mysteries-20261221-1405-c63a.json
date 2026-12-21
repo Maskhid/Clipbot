@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261221-1405-c63a.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Five miles beneath the Pacific, life thrives under pressure that would crush steel."
+  },
+  "created_at": "2026-12-21T14:07:08Z",
+  "credit": null,
+  "duration": 66.93,
+  "end": 66.933333,
+  "hashtags": [
+    "#deepsea",
+    "#oceanmystery",
+    "#marinebiology",
+    "#abyss"
+  ],
+  "hook": null,
+  "id": "mysteries-20261221-1405-c63a",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Atacama Trench?",
+    "summary": "Explored the depths of the Atacama Trench off South America's coast, revealing its extreme pressure and unique life forms like the fragile Atacama snailfish and giant amphipods. Explained how tectonic collision zones fuel earthquakes and support chemosynthetic ecosystems in the hadal zone."
+  },
+  "tag": "clips-2026-12-21",
+  "title": "What Lies at the Bottom of the Atacama Trench?",
+  "watermarked": true
+}

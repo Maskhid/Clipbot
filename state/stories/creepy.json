@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Passenger Warning",
-    "Recalculating Destination",
     "The Wrong Doorbell",
     "The Last Turn",
     "The Heat Map Alert",
@@ -59,9 +57,11 @@
     "The Lowest Shelf",
     "The Humidifier Mist",
     "The Hallway Runner",
-    "The Sound Hole"
+    "The Sound Hole",
+    "The Sleep Timer",
+    "The Tap Handle"
   ],
   "made": {
-    "2026-12-20": 2
+    "2026-12-21": 2
   }
 }

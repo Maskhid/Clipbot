@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261221-1352-209e.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The water is catching up fast and the lock won't budge. Can you break out in time?"
+  },
+  "created_at": "2026-12-21T13:53:46Z",
+  "credit": null,
+  "duration": 40.47,
+  "end": 40.466667,
+  "hashtags": [
+    "#survival",
+    "#subway",
+    "#interactive",
+    "#scenarios"
+  ],
+  "hook": null,
+  "id": "survival-20261221-1352-209e",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Subway Tunnel Panic",
+    "summary": "The viewer smashes the padlock with a heavy wrench found on a maintenance cart and escapes up the stairs to the street level, only to find the city outside in chaos."
+  },
+  "tag": "clips-2026-12-21",
+  "title": "Subway Tunnel Panic - Part 2",
+  "watermarked": true
+}
