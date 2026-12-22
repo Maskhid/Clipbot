@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261222-1429-f5bd.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I thought something was breaking into my apartment every night. The truth was much worse."
+  },
+  "created_at": "2026-12-22T14:31:25Z",
+  "credit": null,
+  "duration": 77.9,
+  "end": 77.9,
+  "hashtags": [
+    "#creepypasta",
+    "#scarystories",
+    "#scarytok",
+    "#horrorstory"
+  ],
+  "hook": null,
+  "id": "creepy-20261222-1429-f5bd",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Hallway Sensors",
+    "summary": "A man notices his hallway motion lights activating in sequence at 3:14 AM every night. He assumes an intruder enters from the front door, but watching the sequence reveals something is leaving his bed and walking out."
+  },
+  "tag": "clips-2026-12-22",
+  "title": "The Hallway Sensors",
+  "watermarked": true
+}

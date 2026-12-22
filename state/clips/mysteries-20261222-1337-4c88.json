@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261222-1337-4c88.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Journeying to the most isolated deep-sea trench off the coast of Australia."
+  },
+  "created_at": "2026-12-22T13:37:51Z",
+  "credit": null,
+  "duration": 37.8,
+  "end": 37.8,
+  "hashtags": [
+    "#DiamantinaTrench",
+    "#DeepOcean",
+    "#MarineBiology",
+    "#OceanMysteries"
+  ],
+  "hook": null,
+  "id": "mysteries-20261222-1337-4c88",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Diamantina Trench?",
+    "summary": "This episode explores the remote Diamantina Trench off Western Australia, highlighting its isolation, crushing pressure, unique deep-sea life, and the ongoing mysteries hidden at its floor."
+  },
+  "tag": "clips-2026-12-22",
+  "title": "What Lies at the Bottom of the Diamantina Trench?",
+  "watermarked": true
+}

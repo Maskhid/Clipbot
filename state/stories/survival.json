@@ -1,16 +1,13 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "The viewer is trapped on a subway train when the river tunnel ruptures. After escaping the flooded car and climbing to street level, the viewer faces a locked security gate while water rises.",
-      "The viewer smashes the padlock with a heavy wrench found on a maintenance cart and escapes up the stairs to the street level, only to find the city outside in chaos."
+      "A sudden, fast-moving wildfire engulfs the protagonist's mountain cabin. After fleeing on foot down a treacherous trail through falling embers, he reaches a deep canyon where the only escape route—a wooden suspension bridge—is actively burning while the fire cuts off his retreat."
     ],
-    "title": "Subway Tunnel Panic"
+    "title": "Blazing Wildfire"
   },
   "history": [
-    "Toxic Green Fog",
-    "Infinite Blizzard",
     "Infinite Blizzard",
     "Infinite Blizzard",
     "Mega Tsunami",
@@ -68,9 +65,11 @@
     "Arctic Icebreak",
     "Arctic Icebreak",
     "Subway Tunnel Panic",
-    "Subway Tunnel Panic"
+    "Subway Tunnel Panic",
+    "Subway Tunnel Panic",
+    "Blazing Wildfire"
   ],
   "made": {
-    "2026-12-21": 2
+    "2026-12-22": 2
   }
 }
