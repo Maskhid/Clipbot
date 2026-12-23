@@ -1,15 +1,6 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "A sudden, fast-moving wildfire engulfs the protagonist's mountain cabin. After fleeing on foot down a treacherous trail through falling embers, he reaches a deep canyon where the only escape route—a wooden suspension bridge—is actively burning while the fire cuts off his retreat."
-    ],
-    "title": "Blazing Wildfire"
-  },
+  "arc": {},
   "history": [
-    "Infinite Blizzard",
-    "Infinite Blizzard",
     "Mega Tsunami",
     "Mega Tsunami",
     "Mega Tsunami",
@@ -67,9 +58,11 @@
     "Subway Tunnel Panic",
     "Subway Tunnel Panic",
     "Subway Tunnel Panic",
+    "Blazing Wildfire",
+    "Blazing Wildfire",
     "Blazing Wildfire"
   ],
   "made": {
-    "2026-12-22": 2
+    "2026-12-23": 2
   }
 }

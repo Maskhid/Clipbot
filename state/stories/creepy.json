@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Heat Map Alert",
-    "The Fourteenth Step",
     "The Live Feed Alert",
     "The Puddle Ahead",
     "The Weight Limit",
@@ -59,9 +57,11 @@
     "The Sleep Timer",
     "The Tap Handle",
     "The Dehumidifier Tank",
-    "The Hallway Sensors"
+    "The Hallway Sensors",
+    "The Last Tab",
+    "The Corner Clamps"
   ],
   "made": {
-    "2026-12-22": 2
+    "2026-12-23": 2
   }
 }
