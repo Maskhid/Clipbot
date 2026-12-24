@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261224-1336-e417.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The storm cellar was a trap, but what is waiting outside is even worse! Can you survive this nightmare?"
+  },
+  "created_at": "2026-12-24T13:37:42Z",
+  "credit": null,
+  "duration": 50.7,
+  "end": 50.7,
+  "hashtags": [
+    "#survivethis",
+    "#volcano",
+    "#survival",
+    "#storytime"
+  ],
+  "hook": null,
+  "id": "survival-20261224-1336-e417",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Volcanic Fallout",
+    "summary": "After narrowly escaping a falling power pole into a storm cellar, toxic gas and a collapsing ceiling force the main character up a scorching hot maintenance ladder, only to surface directly in the path of a fast-approaching volcanic lahar (boiling mudslide)."
+  },
+  "tag": "clips-2026-12-24",
+  "title": "Volcanic Fallout - Part 2",
+  "watermarked": true
+}

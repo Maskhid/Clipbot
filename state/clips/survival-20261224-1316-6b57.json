@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261224-1316-6b57.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "A nearby volcano just exploded and choking ash is suffocating the city. Can you find shelter before it collapses?"
+  },
+  "created_at": "2026-12-24T13:18:14Z",
+  "credit": null,
+  "duration": 57.9,
+  "end": 57.9,
+  "hashtags": [
+    "#SurviveThis",
+    "#VolcanoEruption",
+    "#SurvivalStory",
+    "#InteractiveStory"
+  ],
+  "hook": null,
+  "id": "survival-20261224-1316-6b57",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 1,
+    "series": "Volcanic Fallout",
+    "summary": "A sudden volcanic explosion covers the city in lethal pyroclastic ash and falling debris. As vehicle engines fail and heat rises, the main character attempts to break into a jammed storm cellar, only for a burning power pole to collapse directly toward him."
+  },
+  "tag": "clips-2026-12-24",
+  "title": "Volcanic Fallout - Part 1",
+  "watermarked": true
+}

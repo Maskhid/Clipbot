@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261224-1352-5288.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Ten thousand meters below the Pacific, strange life thrives in extreme dark and crushing pressure."
+  },
+  "created_at": "2026-12-24T13:53:35Z",
+  "credit": null,
+  "duration": 65.67,
+  "end": 65.67,
+  "hashtags": [
+    "#oceanmystery",
+    "#deepsea",
+    "#kurilkamchatkatrench",
+    "#abyssalzone"
+  ],
+  "hook": null,
+  "id": "mysteries-20261224-1352-5288",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Kuril-Kamchatka Trench?",
+    "summary": "This episode explores the extreme depths of the Kuril-Kamchatka Trench in the North Pacific. It highlights extreme pressure, giant amphipods, deep snailfish, and ancient glass sponges thriving in absolute darkness."
+  },
+  "tag": "clips-2026-12-24",
+  "title": "What Lies at the Bottom of the Kuril-Kamchatka Trench?",
+  "watermarked": true
+}
