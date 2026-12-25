@@ -1,6 +1,5 @@
 {
   "history": [
-    "The Speech Transcript",
     "The Sleep App Recording",
     "The Unsubscribed Alarm",
     "The Window Across the Street",
@@ -59,9 +58,10 @@
     "The Corner Clamps",
     "The Visor Mirror",
     "The Treadmill Belt",
-    "The Hallway Sensor"
+    "The Hallway Sensor",
+    "The Draft Guard"
   ],
   "made": {
-    "2026-12-25": 1
+    "2026-12-25": 2
   }
 }
