@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261225-1239-621f.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "A boiling lahar leaves zero room for error. Can you scramble to high ground before the wave hits?"
+  },
+  "created_at": "2026-12-25T12:41:11Z",
+  "credit": null,
+  "duration": 59.27,
+  "end": 59.266667,
+  "hashtags": [
+    "#survivethis",
+    "#volcano",
+    "#naturaldisaster",
+    "#survival"
+  ],
+  "hook": null,
+  "id": "survival-20261225-1239-621f",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 3,
+    "series": "Volcanic Fallout",
+    "summary": "Facing an incoming boiling lahar, the boy sprints to a concrete overpass and scales a maintenance ladder just as the mudflow smashes below. Reaching the elevated highway deck, he is spotted and pulled into an armored rescue vehicle, successfully escaping the volcanic fallout."
+  },
+  "tag": "clips-2026-12-25",
+  "title": "Volcanic Fallout - Part 3",
+  "watermarked": true
+}

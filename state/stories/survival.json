@@ -1,16 +1,13 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "A sudden volcanic explosion covers the city in lethal pyroclastic ash and falling debris. As vehicle engines fail and heat rises, the main character attempts to break into a jammed storm cellar, only for a burning power pole to collapse directly toward him.",
-      "After narrowly escaping a falling power pole into a storm cellar, toxic gas and a collapsing ceiling force the main character up a scorching hot maintenance ladder, only to surface directly in the path of a fast-approaching volcanic lahar (boiling mudslide)."
+      "A massive sinkhole suddenly opens in the middle of a city street, swallowing vehicles and collapsing buildings. You attempt to escape across a suspended metal beam to safety. The beam suddenly snaps, sending you falling directly into the dark abyss."
     ],
-    "title": "Volcanic Fallout"
+    "title": "Massive Sinkhole"
   },
   "history": [
-    "Mega Tsunami",
-    "Volcano Ashfall",
     "Volcano Ashfall",
     "Volcano Ashfall",
     "Solar Storm Crisis",
@@ -68,9 +65,11 @@
     "Blazing Wildfire",
     "Blazing Wildfire",
     "Volcanic Fallout",
-    "Volcanic Fallout"
+    "Volcanic Fallout",
+    "Volcanic Fallout",
+    "Massive Sinkhole"
   ],
   "made": {
-    "2026-12-24": 2
+    "2026-12-25": 2
   }
 }

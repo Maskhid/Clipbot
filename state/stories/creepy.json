@@ -1,6 +1,5 @@
 {
   "history": [
-    "The Weight Limit",
     "The Speech Transcript",
     "The Sleep App Recording",
     "The Unsubscribed Alarm",
@@ -59,9 +58,10 @@
     "The Last Tab",
     "The Corner Clamps",
     "The Visor Mirror",
-    "The Treadmill Belt"
+    "The Treadmill Belt",
+    "The Hallway Sensor"
   ],
   "made": {
-    "2026-12-24": 2
+    "2026-12-25": 1
   }
 }
