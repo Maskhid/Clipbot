@@ -173,11 +173,15 @@
   {
    "date": "2026-12-24",
    "followers": 1
+  },
+  {
+   "date": "2026-12-25",
+   "followers": 1
   }
  ],
  "notes": [],
  "platform": "facebook",
- "updated_at": "2026-12-24T14:22:28Z",
+ "updated_at": "2026-12-25T14:18:06Z",
  "videos": {
   "1005182362004142": {
    "clip_id": "0712cbf28fed-02-f0db",
