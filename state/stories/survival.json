@@ -1,15 +1,6 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "A massive sinkhole suddenly opens in the middle of a city street, swallowing vehicles and collapsing buildings. You attempt to escape across a suspended metal beam to safety. The beam suddenly snaps, sending you falling directly into the dark abyss."
-    ],
-    "title": "Massive Sinkhole"
-  },
+  "arc": {},
   "history": [
-    "Volcano Ashfall",
-    "Volcano Ashfall",
     "Solar Storm Crisis",
     "Solar Storm Crisis",
     "Solar Storm Crisis",
@@ -67,9 +58,11 @@
     "Volcanic Fallout",
     "Volcanic Fallout",
     "Volcanic Fallout",
+    "Massive Sinkhole",
+    "Massive Sinkhole",
     "Massive Sinkhole"
   ],
   "made": {
-    "2026-12-25": 2
+    "2026-12-26": 2
   }
 }

@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261226-1203-ffba.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Falling into the sinkhole was just the beginning. Now the underground is flooding."
+  },
+  "created_at": "2026-12-26T12:05:02Z",
+  "credit": null,
+  "duration": 58.2,
+  "end": 58.2,
+  "hashtags": [
+    "#sinkhole",
+    "#survivethis",
+    "#disasterstory",
+    "#survivalchallenge"
+  ],
+  "hook": null,
+  "id": "survival-20261226-1203-ffba",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Massive Sinkhole",
+    "summary": "You survived the fall by landing on utility wires and a wedged subway car, but a ruptured water main flooded the crater. You leapt to an ancient maintenance ladder just before the train sank, only for the ladder's mounting bolts to begin tearing loose from the crumbling wall."
+  },
+  "tag": "clips-2026-12-26",
+  "title": "Massive Sinkhole - Part 2",
+  "watermarked": true
+}

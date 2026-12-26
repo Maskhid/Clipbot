@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Sleep App Recording",
-    "The Unsubscribed Alarm",
     "The Window Across the Street",
     "The Moved Mug",
     "The Corner Mirror",
@@ -59,9 +57,11 @@
     "The Visor Mirror",
     "The Treadmill Belt",
     "The Hallway Sensor",
-    "The Draft Guard"
+    "The Draft Guard",
+    "The Electric Kettle",
+    "The Window Mesh"
   ],
   "made": {
-    "2026-12-25": 2
+    "2026-12-26": 2
   }
 }
