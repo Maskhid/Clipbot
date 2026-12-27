@@ -1,9 +1,15 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "A global solar flare wipes out all electronics, locking the main character inside a high-rise skybridge. As temperatures soar, he breaks out onto an exterior support beam, which snaps, leaving him hanging by a single cable over the city.",
+      "The boy swings from the snapping cable and crashes safely onto a lower rooftop catwalk. While escaping an exploding transformer and blistering heat, he pries open the roof door only to find the stairwell consumed by an electrical inferno."
+    ],
+    "title": "Solar Flare Grid"
+  },
   "history": [
     "Solar Storm Crisis",
-    "Solar Storm Crisis",
-    "Solar Storm Crisis",
     "Wildfire Inferno",
     "Wildfire Inferno",
     "Wildfire Inferno",
@@ -60,9 +66,11 @@
     "Volcanic Fallout",
     "Massive Sinkhole",
     "Massive Sinkhole",
-    "Massive Sinkhole"
+    "Massive Sinkhole",
+    "Solar Flare Grid",
+    "Solar Flare Grid"
   ],
   "made": {
-    "2026-12-26": 2
+    "2026-12-27": 2
   }
 }

@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261227-1252-732d.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Deep beneath Lake Kivu lies enough gas to cause a catastrophic explosion. Discover what lurks at the bottom of Africa's most dangerous lake."
+  },
+  "created_at": "2026-12-27T12:53:57Z",
+  "credit": null,
+  "duration": 57.07,
+  "end": 57.066016,
+  "hashtags": [
+    "#LakeKivu",
+    "#DeepUnknown",
+    "#OceanMysteries",
+    "#EarthScience"
+  ],
+  "hook": null,
+  "id": "mysteries-20261227-1252-732d",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of Lake Kivu?",
+    "summary": "This episode explores Lake Kivu, where massive amounts of trapped methane and carbon dioxide lie at the bottom. It explains the danger of a limnic eruption and how scientists are extracting gas to prevent disasters."
+  },
+  "tag": "clips-2026-12-27",
+  "title": "What Lies at the Bottom of Lake Kivu?",
+  "watermarked": true
+}

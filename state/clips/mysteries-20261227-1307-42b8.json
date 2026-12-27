@@ -1,0 +1,34 @@
+{
+  "asset": "mysteries-20261227-1307-42b8.mp4",
+  "brands": [
+    "mysteries"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Miles beneath the equator sits an invisible underwater waterfall that keeps our planet alive."
+  },
+  "created_at": "2026-12-27T13:08:44Z",
+  "credit": null,
+  "duration": 68.73,
+  "end": 68.733008,
+  "hashtags": [
+    "#oceanmystery",
+    "#deepsea",
+    "#marinelife",
+    "#earthmysteries"
+  ],
+  "hook": null,
+  "id": "mysteries-20261227-1307-42b8",
+  "shared": false,
+  "source": "story:mysteries",
+  "start": 0,
+  "story": {
+    "niche": "mysteries",
+    "part": 0,
+    "series": "What Lies at the Bottom of the Romanche Trench?",
+    "summary": "Explored the Romanche Trench in the Atlantic Ocean, revealing its immense depth, the massive underwater river of Antarctic Bottom Water that rushes through it, and the unique creatures surviving at its floor."
+  },
+  "tag": "clips-2026-12-27",
+  "title": "What Lies at the Bottom of the Romanche Trench?",
+  "watermarked": true
+}

@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Window Across the Street",
-    "The Moved Mug",
     "The Corner Mirror",
     "The Knotted Cord",
     "The Mirror Delay",
@@ -59,9 +57,11 @@
     "The Hallway Sensor",
     "The Draft Guard",
     "The Electric Kettle",
-    "The Window Mesh"
+    "The Window Mesh",
+    "The Fan Blade",
+    "The Key Ring"
   ],
   "made": {
-    "2026-12-26": 2
+    "2026-12-27": 2
   }
 }

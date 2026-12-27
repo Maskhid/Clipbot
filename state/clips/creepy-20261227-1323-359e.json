@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261227-1323-359e.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I thought it was just dust on my ceiling fan. I was wrong."
+  },
+  "created_at": "2026-12-27T13:25:16Z",
+  "credit": null,
+  "duration": 65.9,
+  "end": 65.9,
+  "hashtags": [
+    "#creepystories",
+    "#shortscarystories",
+    "#horrorstories",
+    "#spooky"
+  ],
+  "hook": null,
+  "id": "creepy-20261227-1323-359e",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Fan Blade",
+    "summary": "A man discovers finger drag marks in the dust under a single blade of his bedroom ceiling fan. When he leaves it spinning at night to stay safe, something inside the ceiling mount reaches down to stop it."
+  },
+  "tag": "clips-2026-12-27",
+  "title": "The Fan Blade",
+  "watermarked": true
+}
