@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Corner Mirror",
-    "The Knotted Cord",
     "The Mirror Delay",
     "The Obstacle Alert",
     "The Autofocus Box",
@@ -59,9 +57,11 @@
     "The Electric Kettle",
     "The Window Mesh",
     "The Fan Blade",
-    "The Key Ring"
+    "The Key Ring",
+    "The Thirty Seconds",
+    "The Height Marks"
   ],
   "made": {
-    "2026-12-27": 2
+    "2026-12-28": 2
   }
 }

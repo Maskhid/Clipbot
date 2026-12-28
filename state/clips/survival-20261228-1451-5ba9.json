@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261228-1451-5ba9.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "The sky is exploding and the building is on fire! Can you escape the final burst of the solar flare?"
+  },
+  "created_at": "2026-12-28T14:53:33Z",
+  "credit": null,
+  "duration": 55.47,
+  "end": 55.466667,
+  "hashtags": [
+    "#survivesthis",
+    "#solarflare",
+    "#apocalypse",
+    "#storytime"
+  ],
+  "hook": null,
+  "id": "survival-20261228-1451-5ba9",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 3,
+    "series": "Solar Flare Grid",
+    "summary": "The main character slams the stairwell door shut to block the electrical fire and climbs the rooftop water tower. He drains the tank to douse the flames, slides down an external pipe, and lands safely in a park just as the entire city goes completely dark."
+  },
+  "tag": "clips-2026-12-28",
+  "title": "Solar Flare Grid - Part 3",
+  "watermarked": true
+}

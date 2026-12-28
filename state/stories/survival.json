@@ -1,16 +1,13 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "A global solar flare wipes out all electronics, locking the main character inside a high-rise skybridge. As temperatures soar, he breaks out onto an exterior support beam, which snaps, leaving him hanging by a single cable over the city.",
-      "The boy swings from the snapping cable and crashes safely onto a lower rooftop catwalk. While escaping an exploding transformer and blistering heat, he pries open the roof door only to find the stairwell consumed by an electrical inferno."
+      "The viewer is trapped at a failing concrete dam during a breach. They race up a metal staircase, reach a locked emergency bunker door, and get swept off their feet as water floods the tower."
     ],
-    "title": "Solar Flare Grid"
+    "title": "Midnight Dam Breach"
   },
   "history": [
-    "Solar Storm Crisis",
-    "Wildfire Inferno",
     "Wildfire Inferno",
     "Wildfire Inferno",
     "Bridge Collapse",
@@ -68,9 +65,11 @@
     "Massive Sinkhole",
     "Massive Sinkhole",
     "Solar Flare Grid",
-    "Solar Flare Grid"
+    "Solar Flare Grid",
+    "Solar Flare Grid",
+    "Midnight Dam Breach"
   ],
   "made": {
-    "2026-12-27": 2
+    "2026-12-28": 2
   }
 }

@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261228-1624-5c93.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "I thought someone was growing taller in my hallway... until I read the dates."
+  },
+  "created_at": "2026-12-28T16:26:58Z",
+  "credit": null,
+  "duration": 69.27,
+  "end": 69.266667,
+  "hashtags": [
+    "#creepypasta",
+    "#horrorstories",
+    "#scarystories",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261228-1624-5c93",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Height Marks",
+    "summary": "A man living alone notices height measurement marks appearing on his doorframe every night. He stays up to catch the intruder, only to realize the marks are dated in reverse—something tall is descending upside down from his ceiling."
+  },
+  "tag": "clips-2026-12-28",
+  "title": "The Height Marks",
+  "watermarked": true
+}
