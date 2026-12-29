@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Mirror Delay",
-    "The Obstacle Alert",
     "The Autofocus Box",
     "The Elevator Floor",
     "The Wrong Pulse",
@@ -59,9 +57,11 @@
     "The Fan Blade",
     "The Key Ring",
     "The Thirty Seconds",
-    "The Height Marks"
+    "The Height Marks",
+    "The Passenger Seatbelt",
+    "The Lint Screen"
   ],
   "made": {
-    "2026-12-28": 2
+    "2026-12-29": 2
   }
 }

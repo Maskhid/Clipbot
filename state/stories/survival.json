@@ -1,15 +1,6 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "The viewer is trapped at a failing concrete dam during a breach. They race up a metal staircase, reach a locked emergency bunker door, and get swept off their feet as water floods the tower."
-    ],
-    "title": "Midnight Dam Breach"
-  },
+  "arc": {},
   "history": [
-    "Wildfire Inferno",
-    "Wildfire Inferno",
     "Bridge Collapse",
     "Bridge Collapse",
     "Bridge Collapse",
@@ -67,9 +58,11 @@
     "Solar Flare Grid",
     "Solar Flare Grid",
     "Solar Flare Grid",
+    "Midnight Dam Breach",
+    "Midnight Dam Breach",
     "Midnight Dam Breach"
   ],
   "made": {
-    "2026-12-28": 2
+    "2026-12-29": 2
   }
 }
