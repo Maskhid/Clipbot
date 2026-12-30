@@ -1,7 +1,5 @@
 {
   "history": [
-    "What Lies at the Bottom of the Kuril Trench?",
-    "What Lies at the Bottom of the Atacama Trench?",
     "What Lies at the Bottom of the Molloy Hole?",
     "What Lies at the Bottom of the Philippine Trench?",
     "What Lies at the Bottom of the Aleutian Trench?",
@@ -59,9 +57,11 @@
     "What Lies at the Bottom of the Izena Hole?",
     "What Lies at the Bottom of the Izu-Ogasawara Trench?",
     "What Lies at the Bottom of the Aleutian Trench?",
-    "What Lies at the Bottom of the Weddell Sea?"
+    "What Lies at the Bottom of the Weddell Sea?",
+    "What Lies at the Bottom of Lake Superior?",
+    "What Lies at the Bottom of the Gakkel Ridge?"
   ],
   "made": {
-    "2026-12-29": 2
+    "2026-12-30": 2
   }
 }

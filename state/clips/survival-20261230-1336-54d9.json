@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261230-1336-54d9.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Trapped in a burning chemical facility with zero exit doors! Can you escape through the air ducts?"
+  },
+  "created_at": "2026-12-30T13:37:37Z",
+  "credit": null,
+  "duration": 50.87,
+  "end": 50.866667,
+  "hashtags": [
+    "#SurviveThis",
+    "#ChemicalLeakSurge",
+    "#InteractiveStory",
+    "#POV"
+  ],
+  "hook": null,
+  "id": "survival-20261230-1336-54d9",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Chemical Leak Surge",
+    "summary": "Locked in a hallway filling with toxic gas, the viewer stacks crates to climb into an overhead ventilation duct. Crawling past a ventilation fan, they climb an emergency chimney to the roof, only to find a massive fireball blocking the roof exit."
+  },
+  "tag": "clips-2026-12-30",
+  "title": "Chemical Leak Surge - Part 2",
+  "watermarked": true
+}

@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Autofocus Box",
-    "The Elevator Floor",
     "The Wrong Pulse",
     "The Wrong Call",
     "The Occupancy Sensor",
@@ -59,9 +57,11 @@
     "The Thirty Seconds",
     "The Height Marks",
     "The Passenger Seatbelt",
-    "The Lint Screen"
+    "The Lint Screen",
+    "The Negative Seconds",
+    "The Door Chain"
   ],
   "made": {
-    "2026-12-29": 2
+    "2026-12-30": 2
   }
 }

@@ -1,9 +1,15 @@
 {
-  "arc": {},
+  "arc": {
+    "part": 2,
+    "parts": 3,
+    "summaries": [
+      "The viewer escaped a toxic chemical plume by climbing an old warehouse roof hatch, but the seals failed. While trying to escape through the hallway exit, the rusted door handle snapped off in their hand, locking them inside as poison gas fills the building.",
+      "Locked in a hallway filling with toxic gas, the viewer stacks crates to climb into an overhead ventilation duct. Crawling past a ventilation fan, they climb an emergency chimney to the roof, only to find a massive fireball blocking the roof exit."
+    ],
+    "title": "Chemical Leak Surge"
+  },
   "history": [
     "Bridge Collapse",
-    "Bridge Collapse",
-    "Bridge Collapse",
     "Sky Tram Trap",
     "Sky Tram Trap",
     "Sky Tram Trap",
@@ -60,9 +66,11 @@
     "Solar Flare Grid",
     "Midnight Dam Breach",
     "Midnight Dam Breach",
-    "Midnight Dam Breach"
+    "Midnight Dam Breach",
+    "Chemical Leak Surge",
+    "Chemical Leak Surge"
   ],
   "made": {
-    "2026-12-29": 2
+    "2026-12-30": 2
   }
 }
