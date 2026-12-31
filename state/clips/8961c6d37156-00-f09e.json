@@ -1,0 +1,58 @@
+{
+  "asset": "8961c6d37156-00-f09e.mp4",
+  "brands": [
+    "peakgaminggt"
+  ],
+  "campaign": {
+    "brief": "Priority: funny moments, crazy gaming moments and big reactions; also strong opinions, memorable quotes and the best IRL interactions. One clear moment per clip; cut anything that needs more than a few seconds of context. Never portray Bobby in a negative light. Captions and titles must match what actually happens.",
+    "captions": true,
+    "content_type": "a moment from streamer Bobby Vanriper's Twitch stream",
+    "cta": "Follow Bobby Vanriper on Twitch: twitch.tv/bobby_vanriper",
+    "end_card": {
+      "seconds": 3,
+      "text": "Follow Bobby Vanriper on Twitch\ntwitch.tv/bobby_vanriper"
+    },
+    "hashtag_pool": [
+      "#twitch",
+      "#streamer",
+      "#twitchclips",
+      "#gaming",
+      "#funnymoments"
+    ],
+    "hashtags": [
+      "#bobbyvanriper"
+    ],
+    "max_hashtags": 4,
+    "name": "Bobby Van Riper",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "pool_pick": 3
+  },
+  "captions": {
+    "hype": "Pure panic when the hiding spots run out at the worst possible time 😭💀"
+  },
+  "created_at": "2026-12-31T09:59:17Z",
+  "credit": "@bobby_vanriper on Twitch",
+  "duration": 16.3,
+  "end": 4212.2,
+  "hashtags": [
+    "#roblox",
+    "#robloxhorror",
+    "#twitchclips",
+    "#gaming",
+    "#funnygamingmoments"
+  ],
+  "hook": "There is NO room left to hide 😭",
+  "id": "8961c6d37156-00-f09e",
+  "score": 3.723,
+  "shared": false,
+  "source": "https://www.twitch.tv/videos/2973766639",
+  "source_key": "8961c6d37156",
+  "start": 4195.9,
+  "tag": "clips-2026-12-31",
+  "title": "The panic when there's nowhere left to hide",
+  "watermarked": true
+}
