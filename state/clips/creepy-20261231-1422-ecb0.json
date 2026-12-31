@@ -1,0 +1,34 @@
+{
+  "asset": "creepy-20261231-1422-ecb0.mp4",
+  "brands": [
+    "creepy"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "If your fridge door doesn't hiss when you pull it open, check the rubber seal."
+  },
+  "created_at": "2026-12-31T14:24:09Z",
+  "credit": null,
+  "duration": 65.37,
+  "end": 65.366667,
+  "hashtags": [
+    "#creepystory",
+    "#horrorstories",
+    "#scaryshorts",
+    "#aftermidnight"
+  ],
+  "hook": null,
+  "id": "creepy-20261231-1422-ecb0",
+  "shared": false,
+  "source": "story:creepy",
+  "start": 0,
+  "story": {
+    "niche": "creepy",
+    "part": 0,
+    "series": "The Magnetic Seal",
+    "summary": "A woman realizes her refrigerator has lost its airtight suction, assuming the magnetic seal is broken. When testing the perimeter with paper, she discovers four finger-shaped depressions keeping the gasket pinched from within. Late at night, the door breathes frost into the room and opens on its own."
+  },
+  "tag": "clips-2026-12-31",
+  "title": "The Magnetic Seal",
+  "watermarked": true
+}

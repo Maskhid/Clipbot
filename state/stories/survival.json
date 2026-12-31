@@ -1,16 +1,13 @@
 {
   "arc": {
-    "part": 2,
+    "part": 1,
     "parts": 3,
     "summaries": [
-      "The viewer escaped a toxic chemical plume by climbing an old warehouse roof hatch, but the seals failed. While trying to escape through the hallway exit, the rusted door handle snapped off in their hand, locking them inside as poison gas fills the building.",
-      "Locked in a hallway filling with toxic gas, the viewer stacks crates to climb into an overhead ventilation duct. Crawling past a ventilation fan, they climb an emergency chimney to the roof, only to find a massive fireball blocking the roof exit."
+      "While hiking an alpine ridge, you trigger a massive slab avalanche barreling toward you at eighty miles per hour. You sprint diagonally toward a granite shelter but slip on blue ice and skid toward a lethal precipice, catching a rock edge just before the roaring snow wave buries you completely."
     ],
-    "title": "Chemical Leak Surge"
+    "title": "Alpine Avalanche"
   },
   "history": [
-    "Bridge Collapse",
-    "Sky Tram Trap",
     "Sky Tram Trap",
     "Sky Tram Trap",
     "Giant Sinkhole",
@@ -68,9 +65,11 @@
     "Midnight Dam Breach",
     "Midnight Dam Breach",
     "Chemical Leak Surge",
-    "Chemical Leak Surge"
+    "Chemical Leak Surge",
+    "Chemical Leak Surge",
+    "Alpine Avalanche"
   ],
   "made": {
-    "2026-12-30": 2
+    "2026-12-31": 2
   }
 }

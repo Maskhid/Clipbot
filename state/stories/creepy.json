@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Wrong Pulse",
-    "The Wrong Call",
     "The Occupancy Sensor",
     "The 10 PM Blinds",
     "The Blank Contact",
@@ -59,9 +57,11 @@
     "The Passenger Seatbelt",
     "The Lint Screen",
     "The Negative Seconds",
-    "The Door Chain"
+    "The Door Chain",
+    "The Magnetic Seal",
+    "The Motion Nightlight"
   ],
   "made": {
-    "2026-12-30": 2
+    "2026-12-31": 2
   }
 }

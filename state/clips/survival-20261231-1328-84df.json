@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20261231-1328-84df.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "Trapped between a roaring rooftop fireball and a toxic gas cloud—how do you escape?"
+  },
+  "created_at": "2026-12-31T13:29:48Z",
+  "credit": null,
+  "duration": 56.5,
+  "end": 56.5,
+  "hashtags": [
+    "#SurviveThis",
+    "#ChemicalLeak",
+    "#SurvivalStory",
+    "#AnimationSeries"
+  ],
+  "hook": null,
+  "id": "survival-20261231-1328-84df",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 3,
+    "series": "Chemical Leak Surge",
+    "summary": "Trapped at the top of an exhaust chimney by a massive roof fire, the viewer kicks open an exterior exhaust vent to reach an outside ladder. When the rusty ladder detaches from the wall, they slide down the railing and land safely in a sandpile, escaping the toxic zone upwind."
+  },
+  "tag": "clips-2026-12-31",
+  "title": "Chemical Leak Surge - Part 3",
+  "watermarked": true
+}

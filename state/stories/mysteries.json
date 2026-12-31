@@ -1,7 +1,5 @@
 {
   "history": [
-    "What Lies at the Bottom of the Molloy Hole?",
-    "What Lies at the Bottom of the Philippine Trench?",
     "What Lies at the Bottom of the Aleutian Trench?",
     "What Lies Inside the Boötes Void?",
     "What Lies Inside the Lowest Point of the Atlantic?",
@@ -59,9 +57,11 @@
     "What Lies at the Bottom of the Aleutian Trench?",
     "What Lies at the Bottom of the Weddell Sea?",
     "What Lies at the Bottom of Lake Superior?",
-    "What Lies at the Bottom of the Gakkel Ridge?"
+    "What Lies at the Bottom of the Gakkel Ridge?",
+    "What Lies at the Bottom of the Yap Trench?",
+    "What Lies at the Bottom of Sirena Deep?"
   ],
   "made": {
-    "2026-12-30": 2
+    "2026-12-31": 2
   }
 }
