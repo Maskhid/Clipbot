@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20270101-1419-2e92.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "An ice tower collapses above you on a sheer mountain cliff. Could you make this desperate leap to survive?"
+  },
+  "created_at": "2027-01-01T14:21:41Z",
+  "credit": null,
+  "duration": 57.03,
+  "end": 57.033333,
+  "hashtags": [
+    "#alpineavalanche",
+    "#survivethis",
+    "#mountainrescue",
+    "#survivalchallenge"
+  ],
+  "hook": null,
+  "id": "survival-20270101-1419-2e92",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 3,
+    "series": "Alpine Avalanche",
+    "summary": "Facing an imminent serac collapse above, you use your backpack as a sled to slide down a treacherous couloir. Steering past rocks and braking through debris, you successfully reach the safety of the lower pine forest."
+  },
+  "tag": "clips-2027-01-01",
+  "title": "Alpine Avalanche - Part 3",
+  "watermarked": true
+}

@@ -1,7 +1,5 @@
 {
   "history": [
-    "The Occupancy Sensor",
-    "The 10 PM Blinds",
     "The Blank Contact",
     "The Unsaved Bookmark",
     "The Smart Lock Alert",
@@ -59,9 +57,11 @@
     "The Negative Seconds",
     "The Door Chain",
     "The Magnetic Seal",
-    "The Motion Nightlight"
+    "The Motion Nightlight",
+    "The Noise Machine",
+    "The Spring Stopper"
   ],
   "made": {
-    "2026-12-31": 2
+    "2027-01-01": 2
   }
 }

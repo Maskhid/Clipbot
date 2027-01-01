@@ -1,15 +1,6 @@
 {
-  "arc": {
-    "part": 1,
-    "parts": 3,
-    "summaries": [
-      "While hiking an alpine ridge, you trigger a massive slab avalanche barreling toward you at eighty miles per hour. You sprint diagonally toward a granite shelter but slip on blue ice and skid toward a lethal precipice, catching a rock edge just before the roaring snow wave buries you completely."
-    ],
-    "title": "Alpine Avalanche"
-  },
+  "arc": {},
   "history": [
-    "Sky Tram Trap",
-    "Sky Tram Trap",
     "Giant Sinkhole",
     "Giant Sinkhole",
     "Giant Sinkhole",
@@ -67,9 +58,11 @@
     "Chemical Leak Surge",
     "Chemical Leak Surge",
     "Chemical Leak Surge",
+    "Alpine Avalanche",
+    "Alpine Avalanche",
     "Alpine Avalanche"
   ],
   "made": {
-    "2026-12-31": 2
+    "2027-01-01": 2
   }
 }

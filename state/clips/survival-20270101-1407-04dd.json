@@ -1,0 +1,34 @@
+{
+  "asset": "survival-20270101-1407-04dd.mp4",
+  "brands": [
+    "survival"
+  ],
+  "campaign": null,
+  "captions": {
+    "story": "You are buried alive under an avalanche hanging off a cliff! Here is how to survive."
+  },
+  "created_at": "2027-01-01T14:09:00Z",
+  "credit": null,
+  "duration": 55.13,
+  "end": 55.133333,
+  "hashtags": [
+    "#avalanche",
+    "#survival",
+    "#survivethis",
+    "#alpine"
+  ],
+  "hook": null,
+  "id": "survival-20270101-1407-04dd",
+  "shared": false,
+  "source": "story:survival",
+  "start": 0,
+  "story": {
+    "niche": "survival",
+    "part": 2,
+    "series": "Alpine Avalanche",
+    "summary": "After being buried hanging off a cliff, you spit to determine gravity, carve an air pocket, and break through the snow crust. Once on the ledge, a secondary ice tower cracks above, threatening to crush everything."
+  },
+  "tag": "clips-2027-01-01",
+  "title": "Alpine Avalanche - Part 2",
+  "watermarked": true
+}
