@@ -1,0 +1,59 @@
+{
+  "asset": "34d5288d5209-00-7054.mp4",
+  "brands": [
+    "peakgaminggt"
+  ],
+  "campaign": {
+    "brief": "Priority: funny moments, crazy gaming moments and big reactions; also strong opinions, memorable quotes and the best IRL interactions. One clear moment per clip; cut anything that needs more than a few seconds of context. Never portray Bobby in a negative light. Captions and titles must match what actually happens.",
+    "captions": true,
+    "content_type": "a moment from streamer Bobby Vanriper's Twitch stream",
+    "cta": "Follow Bobby Vanriper on Twitch: twitch.tv/bobby_vanriper",
+    "end_card": {
+      "seconds": 3,
+      "text": "Follow Bobby Vanriper on Twitch\ntwitch.tv/bobby_vanriper"
+    },
+    "hashtag_pool": [
+      "#twitch",
+      "#streamer",
+      "#twitchclips",
+      "#gaming",
+      "#funnymoments"
+    ],
+    "hashtags": [
+      "#bobbyvanriper"
+    ],
+    "max_hashtags": 4,
+    "name": "Bobby Van Riper",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "pool_pick": 3
+  },
+  "captions": {
+    "hype": "Seeing Bobby experience OG Fortnite again is pure nostalgia 🙌🔥"
+  },
+  "created_at": "2027-01-02T00:13:09Z",
+  "credit": "@bobby_vanriper on Twitch",
+  "duration": 18.1,
+  "end": 1345.4,
+  "hashtags": [
+    "#fortnite",
+    "#ogfortnite",
+    "#fortniteog",
+    "#gaming",
+    "#twitchclips",
+    "#streamer"
+  ],
+  "hook": "Bobby finding OG Fortnite was PURE joy 😂",
+  "id": "34d5288d5209-00-7054",
+  "score": 4.346,
+  "shared": false,
+  "source": "https://www.twitch.tv/videos/2974522181",
+  "source_key": "34d5288d5209",
+  "start": 1327.3,
+  "tag": "clips-2027-01-02",
+  "title": "Bobby Finally Found OG Fortnite And Lost His Mind",
+  "watermarked": true
+}
